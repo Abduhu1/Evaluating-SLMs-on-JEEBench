@@ -1,0 +1,962 @@
+[
+  {
+    "description": "JEE Adv 2022 Paper 1",
+    "index": 39,
+    "subject": "chem",
+    "type": "Numeric",
+    "question": "A solution is prepared by mixing $0.01 \\mathrm{~mol}$ each of $\\mathrm{H}_{2} \\mathrm{CO}_{3}, \\mathrm{NaHCO}_{3}, \\mathrm{Na}_{2} \\mathrm{CO}_{3}$, and $\\mathrm{NaOH}$ in $100 \\mathrm{~mL}$ of water. What is the $p \\mathrm{H}$ of the resulting solution?\n\n[Given: $p \\mathrm{~K}_{\\mathrm{a} 1}$ and $p \\mathrm{~K}_{\\mathrm{a} 2}$ of $\\mathrm{H}_{2} \\mathrm{CO}_{3}$ are 6.37 and 10.32, respectively; $\\log 2=0.30$ ]",
+    "gold": "10.02"
+  },
+  {
+    "description": "JEE Adv 2023 Paper 2",
+    "index": 43,
+    "subject": "chem",
+    "type": "Integer",
+    "question": "Among $\\left[\\mathrm{I}_{3}\\right]^{+},\\left[\\mathrm{SiO}_{4}\\right]^{4-}, \\mathrm{SO}_{2} \\mathrm{Cl}_{2}, \\mathrm{XeF}_{2}, \\mathrm{SF}_{4}, \\mathrm{ClF}_{3}, \\mathrm{Ni}(\\mathrm{CO})_{4}, \\mathrm{XeO}_{2} \\mathrm{~F}_{2},\\left[\\mathrm{PtCl}_{4}\\right]^{2-}, \\mathrm{XeF}_{4}$, and $\\mathrm{SOCl}_{2}$, what is the total number of species having $s p^{3}$ hybridised central atom?",
+    "gold": "5"
+  },
+  {
+    "description": "JEE Adv 2023 Paper 1",
+    "index": 6,
+    "subject": "math",
+    "type": "MCQ",
+    "question": "Let $X=\\left\\{(x, y) \\in \\mathbb{Z} \\times \\mathbb{Z}: \\frac{x^{2}}{8}+\\frac{y^{2}}{20}<1\\right.$ and $\\left.y^{2}<5 x\\right\\}$. Three distinct points $P, Q$ and $R$ are randomly chosen from $X$. Then the probability that $P, Q$ and $R$ form a triangle whose area is a positive integer, is\n\n(A) $\\frac{71}{220}$\n\n\n\n(B) $\\frac{73}{220}$\n\n\n\n(C) $\\frac{79}{220}$\n\n\n\n(D) $\\frac{83}{220}$",
+    "gold": "B"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 2",
+    "index": 22,
+    "subject": "chem",
+    "type": "MCQ",
+    "question": "The geometries of the ammonia complexes of $\\mathrm{Ni}^{2+}, \\mathrm{Pt}^{2+}$ and $\\mathrm{Zn}^{2+}$, respectively, are\n\n(A) octahedral, square planar and tetrahedral\n\n(B) square planar, octahedral and tetrahedral\n\n(C) tetrahedral, square planar and octahedral\n\n(D) octahedral, tetrahedral and square planar",
+    "gold": "A"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 2",
+    "index": 12,
+    "subject": "phy",
+    "type": "MCQ(multiple)",
+    "question": "A block with mass $M$ is connected by a massless spring with stiffness constant $k$ to a rigid wall and moves without friction on a horizontal surface. The block oscillates with small amplitude $A$ about an equilibrium position $x_{0}$. Consider two cases: (i) when the block is at $x_{0}$; and (ii) when the block is at $x=x_{0}+A$. In both the cases, a particle with mass $m(<M)$ is softly placed on the block after which they stick to each other. Which of the following statement(s) is(are) true about the motion after the mass $m$ is placed on the mass $M$ ?\n\n(A) The amplitude of oscillation in the first case changes by a factor of $\\sqrt{\\frac{M}{m+M}}$, whereas in the second case it remains unchanged\n\n(B) The final time period of oscillation in both the cases is same\n\n(C) The total energy decreases in both the cases\n\n(D) The instantaneous speed at $x_{0}$ of the combined masses decreases in both the cases",
+    "gold": "ABD"
+  },
+  {
+    "description": "JEE Adv 2017 Paper 2",
+    "index": 28,
+    "subject": "chem",
+    "type": "MCQ(multiple)",
+    "question": "In a bimolecular reaction, the steric factor $P$ was experimentally determined to be 4.5 . The correct option(s) among the following is(are)\n\n[A] The activation energy of the reaction is unaffected by the value of the steric factor\n\n[B] Experimentally determined value of frequency factor is higher than that predicted by Arrhenius equation\n\n[C] Since $\\mathrm{P}=4.5$, the reaction will not proceed unless an effective catalyst is used\n\n[D] The value of frequency factor predicted by Arrhenius equation is higher than that determined experimentally",
+    "gold": "AB"
+  },
+  {
+    "description": "JEE Adv 2017 Paper 1",
+    "index": 29,
+    "subject": "chem",
+    "type": "Integer",
+    "question": "Among $\\mathrm{H}_{2}, \\mathrm{He}_{2}{ }^{+}, \\mathrm{Li}_{2}, \\mathrm{Be}_{2}, \\mathrm{~B}_{2}, \\mathrm{C}_{2}, \\mathrm{~N}_{2}, \\mathrm{O}_{2}^{-}$, and $\\mathrm{F}_{2}$, what is the number of diamagnetic species? (Atomic numbers: $\\mathrm{H}=1, \\mathrm{He}=2, \\mathrm{Li}=3, \\mathrm{Be}=4, \\mathrm{~B}=5, \\mathrm{C}=6, \\mathrm{~N}=7, \\mathrm{O}=8, \\mathrm{~F}=9$ )",
+    "gold": "5"
+  },
+  {
+    "description": "JEE Adv 2022 Paper 1",
+    "index": 53,
+    "subject": "chem",
+    "type": "MCQ",
+    "question": "LIST-I contains metal species and LIST-II contains their properties.\n\nLIST-I\n(I) $\\left[\\mathrm{Cr}(\\mathrm{CN})_{6}\\right]^{4-}$\n(II) $\\left[\\mathrm{RuCl}_{6}\\right]^{2-}$\n(III) $\\left[\\mathrm{Cr}\\left(\\mathrm{H}_{2} \\mathrm{O}\\right)_{6}\\right]^{2+}$\n(IV) $\\left[\\mathrm{Fe}\\left(\\mathrm{H}_{2} \\mathrm{O}\\right)_{6}\\right]^{2+}$\n\nLIST-II\n(P) $t_{2 \\mathrm{~g}}$ orbitals contain 4 electrons\n(Q) $\\mu$ (spin-only $=4.9 \\mathrm{BM}$\n(R) low spin complex ion\n(S) metal ion in $4+$ oxidation state\n(T) $d^{4}$ species\n\n[Given: Atomic number of $\\mathrm{Cr}=24, \\mathrm{Ru}=44, \\mathrm{Fe}=26$ ]\n\nMatch each metal species in LIST-I with their properties in LIST-II, and choose the correct option\n\n(A) I $\\rightarrow$ R, T; II $\\rightarrow$ P, S; III $\\rightarrow$ Q, T; IV $\\rightarrow$ P, Q\n\n(B) I $\\rightarrow$ R, S; II $\\rightarrow$ P, T; III $\\rightarrow$ P, Q; IV $\\rightarrow$ Q, T\n\n(C) I $\\rightarrow \\mathrm{P}, \\mathrm{R} ; \\mathrm{II} \\rightarrow \\mathrm{R}, \\mathrm{S}$; III $\\rightarrow \\mathrm{R}, \\mathrm{T}$; IV $\\rightarrow \\mathrm{P}, \\mathrm{T}$\n\n(D) I $\\rightarrow$ Q, T; II $\\rightarrow \\mathrm{S}, \\mathrm{T}$; III $\\rightarrow \\mathrm{P}, \\mathrm{T}$; IV $\\rightarrow \\mathrm{Q}, \\mathrm{R}$",
+    "gold": "A"
+  },
+  {
+    "description": "JEE Adv 2023 Paper 2",
+    "index": 19,
+    "subject": "phy",
+    "type": "MCQ",
+    "question": "Young's modulus of elasticity $Y$ is expressed in terms of three derived quantities, namely, the gravitational constant $G$, Planck's constant $h$ and the speed of light $c$, as $Y=c^{\\alpha} h^{\\beta} G^{\\gamma}$. Which of the following is the correct option?\n\n\n\n(A) $\\alpha=7, \\beta=-1, \\gamma=-2$\n\n\n\n(B) $\\alpha=-7, \\beta=-1, \\gamma=-2$\n\n\n\n(C) $\\alpha=7, \\beta=-1, \\gamma=2$\n\n\n\n(D) $\\alpha=-7, \\beta=1, \\gamma=-2$",
+    "gold": "A"
+  },
+  {
+    "description": "JEE Adv 2020 Paper 2",
+    "index": 41,
+    "subject": "math",
+    "type": "Integer",
+    "question": "Let the functions $f:(-1,1) \\rightarrow \\mathbb{R}$ and $g:(-1,1) \\rightarrow(-1,1)$ be defined by\n\n\\[\nf(x)=|2 x-1|+|2 x+1| \\text { and } g(x)=x-[x] .\n\\]\n\nwhere $[x]$ denotes the greatest integer less than or equal to $x$. Let $f \\circ g:(-1,1) \\rightarrow \\mathbb{R}$ be the composite function defined by $(f \\circ g)(x)=f(g(x))$. Suppose $c$ is the number of points in the interval $(-1,1)$ at which $f \\circ g$ is NOT continuous, and suppose $d$ is the number of points in the interval $(-1,1)$ at which $f \\circ g$ is NOT differentiable. Then what is the value of $c+d$?",
+    "gold": "4"
+  },
+  {
+    "description": "JEE Adv 2021 Paper 2",
+    "index": 21,
+    "subject": "chem",
+    "type": "MCQ(multiple)",
+    "question": "For the following reaction\n\n$2 \\mathbf{X}+\\mathbf{Y} \\stackrel{k}{\\rightarrow} \\mathbf{P}$\n\nthe rate of reaction is $\\frac{d[\\mathbf{P}]}{d t}=k[\\mathbf{X}]$. Two moles of $\\mathbf{X}$ are mixed with one mole of $\\mathbf{Y}$ to make 1.0 L of solution. At $50 \\mathrm{~s}, 0.5$ mole of $\\mathbf{Y}$ is left in the reaction mixture. The correct statement(s) about the reaction is(are)\n\n$($ Use $: \\ln 2=0.693)$\n\n(A) The rate constant, $k$, of the reaction is $13.86 \\times 10^{-4} \\mathrm{~s}^{-1}$.\n\n(B) Half-life of $\\mathbf{X}$ is $50 \\mathrm{~s}$.\n\n(C) At $50 \\mathrm{~s},-\\frac{d[\\mathbf{X}]}{d t}=13.86 \\times 10^{-3} \\mathrm{~mol} \\mathrm{~L}^{-1} \\mathrm{~s}^{-1}$.\n\n(D) At $100 \\mathrm{~s},-\\frac{d[\\mathrm{Y}]}{d t}=3.46 \\times 10^{-3} \\mathrm{~mol} \\mathrm{~L}^{-1} \\mathrm{~s}^{-1}$.",
+    "gold": "BCD"
+  },
+  {
+    "description": "JEE Adv 2023 Paper 1",
+    "index": 10,
+    "subject": "math",
+    "type": "Integer",
+    "question": "Let $7 \\overbrace{5 \\cdots 5}^{r} 7$ denote the $(r+2)$ digit number where the first and the last digits are 7 and the remaining $r$ digits are 5 . Consider the sum $S=77+757+7557+\\cdots+7 \\overbrace{5 \\cdots 5}^{98}7$. If $S=\\frac{7 \\overbrace{5 \\cdots 5}^{99}7+m}{n}$, where $m$ and $n$ are natural numbers less than 3000 , then what is the value of $m+n$?",
+    "gold": "1219"
+  },
+  {
+    "description": "JEE Adv 2021 Paper 1",
+    "index": 28,
+    "subject": "chem",
+    "type": "Numeric",
+    "question": "The boiling point of water in a 0.1 molal silver nitrate solution (solution $\\mathbf{A}$ ) is $\\mathbf{x}^{\\circ} \\mathrm{C}$. To this solution $\\mathbf{A}$, an equal volume of 0.1 molal aqueous barium chloride solution is added to make a new solution $\\mathbf{B}$. The difference in the boiling points of water in the two solutions $\\mathbf{A}$ and $\\mathbf{B}$ is $\\mathbf{y} \\times 10^{-2}{ }^{\\circ} \\mathrm{C}$.\n(Assume: Densities of the solutions $\\mathbf{A}$ and $\\mathbf{B}$ are the same as that of water and the soluble salts dissociate completely.\nUse: Molal elevation constant (Ebullioscopic Constant), $K_b=0.5 \\mathrm{~K} \\mathrm{~kg} \\mathrm{~mol}^{-1}$; Boiling point of pure water as $100^{\\circ} \\mathrm{C}$.) What is the value of $|\\mathbf{y}|$?",
+    "gold": "2.5"
+  },
+  {
+    "description": "JEE Adv 2022 Paper 2",
+    "index": 40,
+    "subject": "chem",
+    "type": "Integer",
+    "question": "The reaction of $\\mathrm{Xe}$ and $\\mathrm{O}_{2} \\mathrm{~F}_{2}$ gives a Xe compound $\\mathbf{P}$. What is the number of moles of $\\mathrm{HF}$ produced by the complete hydrolysis of $1 \\mathrm{~mol}$ of $\\mathbf{P}$?",
+    "gold": "4"
+  },
+  {
+    "description": "JEE Adv 2020 Paper 2",
+    "index": 27,
+    "subject": "chem",
+    "type": "MCQ(multiple)",
+    "question": "Which among the following statement(s) is(are) true for the extraction of aluminium from bauxite?\n\n(A) Hydrated $\\mathrm{Al}_{2} \\mathrm{O}_{3}$ precipitates, when $\\mathrm{CO}_{2}$ is bubbled through a solution of sodium aluminate.\n\n(B) Addition of $\\mathrm{Na}_{3} \\mathrm{AlF}_{6}$ lowers the melting point of alumina.\n\n(C) $\\mathrm{CO}_{2}$ is evolved at the anode during electrolysis.\n\n(D) The cathode is a steel vessel with a lining of carbon.",
+    "gold": "ABCD"
+  },
+  {
+    "description": "JEE Adv 2022 Paper 2",
+    "index": 1,
+    "subject": "math",
+    "type": "Integer",
+    "question": "Let $\\alpha$ and $\\beta$ be real numbers such that $-\\frac{\\pi}{4}<\\beta<0<\\alpha<\\frac{\\pi}{4}$. If $\\sin (\\alpha+\\beta)=\\frac{1}{3}$ and $\\cos (\\alpha-\\beta)=\\frac{2}{3}$, then what is the greatest integer less than or equal to\n\n\\[\n\\left(\\frac{\\sin \\alpha}{\\cos \\beta}+\\frac{\\cos \\beta}{\\sin \\alpha}+\\frac{\\cos \\alpha}{\\sin \\beta}+\\frac{\\sin \\beta}{\\cos \\alpha}\\right)^{2}\n\\]?",
+    "gold": "1"
+  },
+  {
+    "description": "JEE Adv 2018 Paper 2",
+    "index": 27,
+    "subject": "chem",
+    "type": "Numeric",
+    "question": "To measure the quantity of $\\mathrm{MnCl}_{2}$ dissolved in an aqueous solution, it was completely converted to $\\mathrm{KMnO}_{4}$ using the reaction, $\\mathrm{MnCl}_{2}+\\mathrm{K}_{2} \\mathrm{~S}_{2} \\mathrm{O}_{8}+\\mathrm{H}_{2} \\mathrm{O} \\rightarrow \\mathrm{KMnO}_{4}+\\mathrm{H}_{2} \\mathrm{SO}_{4}+\\mathrm{HCl}$ (equation not balanced).\n\nFew drops of concentrated $\\mathrm{HCl}$ were added to this solution and gently warmed. Further, oxalic acid (225 mg) was added in portions till the colour of the permanganate ion disappeared. The quantity of $\\mathrm{MnCl}_{2}$ (in $\\mathrm{mg}$ ) present in the initial solution is\n\n(Atomic weights in $\\mathrm{g} \\mathrm{mol}^{-1}: \\mathrm{Mn}=55, \\mathrm{Cl}=35.5$ )",
+    "gold": "126"
+  },
+  {
+    "description": "JEE Adv 2020 Paper 2",
+    "index": 32,
+    "subject": "chem",
+    "type": "Numeric",
+    "question": "Liquids $\\mathbf{A}$ and $\\mathbf{B}$ form ideal solution for all compositions of $\\mathbf{A}$ and $\\mathbf{B}$ at $25^{\\circ} \\mathrm{C}$. Two such solutions with 0.25 and 0.50 mole fractions of $\\mathbf{A}$ have the total vapor pressures of 0.3 and 0.4 bar, respectively. What is the vapor pressure of pure liquid $\\mathbf{B}$ in bar?",
+    "gold": "0.2"
+  },
+  {
+    "description": "JEE Adv 2018 Paper 1",
+    "index": 40,
+    "subject": "math",
+    "type": "MCQ(multiple)",
+    "question": "For every twice differentiable function $f: \\mathbb{R} \\rightarrow[-2,2]$ with $(f(0))^{2}+\\left(f^{\\prime}(0)\\right)^{2}=85$, which of the following statement(s) is (are) TRUE?\n\n(A) There exist $r, s \\in \\mathbb{R}$, where $r<s$, such that $f$ is one-one on the open interval $(r, s)$\n\n(B) There exists $x_{0} \\in(-4,0)$ such that $\\left|f^{\\prime}\\left(x_{0}\\right)\\right| \\leq 1$\n\n(C) $\\lim _{x \\rightarrow \\infty} f(x)=1$\n\n(D) There exists $\\alpha \\in(-4,4)$ such that $f(\\alpha)+f^{\\prime \\prime}(\\alpha)=0$ and $f^{\\prime}(\\alpha) \\neq 0$",
+    "gold": "ABD"
+  },
+  {
+    "description": "JEE Adv 2021 Paper 2",
+    "index": 26,
+    "subject": "chem",
+    "type": "Numeric",
+    "question": "At $298 \\mathrm{~K}$, the limiting molar conductivity of a weak monobasic acid is $4 \\times 10^2 \\mathrm{~S} \\mathrm{~cm}^2 \\mathrm{~mol}^{-1}$. At $298 \\mathrm{~K}$, for an aqueous solution of the acid the degree of dissociation is $\\alpha$ and the molar conductivity is $\\mathbf{y} \\times 10^2 \\mathrm{~S} \\mathrm{~cm}^2 \\mathrm{~mol}^{-1}$. At $298 \\mathrm{~K}$, upon 20 times dilution with water, the molar conductivity of the solution becomes $3 \\mathbf{y} \\times 10^2 \\mathrm{~S} \\mathrm{~cm}^2 \\mathrm{~mol}^{-1}$. What is the value of $\\mathbf{y}$?",
+    "gold": "0.86"
+  },
+  {
+    "description": "JEE Adv 2018 Paper 2",
+    "index": 48,
+    "subject": "math",
+    "type": "Numeric",
+    "question": "Let $P$ be a point in the first octant, whose image $Q$ in the plane $x+y=3$ (that is, the line segment $P Q$ is perpendicular to the plane $x+y=3$ and the mid-point of $P Q$ lies in the plane $x+y=3$ ) lies on the $z$-axis. Let the distance of $P$ from the $x$-axis be 5 . If $R$ is the image of $P$ in the $x y$-plane, then what is the length of $P R$?",
+    "gold": "8"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 1",
+    "index": 38,
+    "subject": "math",
+    "type": "MCQ",
+    "question": "A debate club consists of 6 girls and 4 boys. A team of 4 members is to be selected from this club including the selection of a captain (from among these 4 members) for the team. If the team has to include at most one boy, then the number of ways of selecting the team is\n\n(A) 380\n\n(B) 320\n\n(C) 260\n\n(D) 95",
+    "gold": "A"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 1",
+    "index": 15,
+    "subject": "phy",
+    "type": "Integer",
+    "question": "The isotope ${ }_{5}^{12} \\mathrm{~B}$ having a mass 12.014 u undergoes $\\beta$-decay to ${ }_{6}^{12} \\mathrm{C}$. ${ }_{6}^{12} \\mathrm{C}$ has an excited state of the nucleus $\\left({ }_{6}^{12} \\mathrm{C}^{*}\\right)$ at $4.041 \\mathrm{MeV}$ above its ground state. If ${ }_{5}^{12} \\mathrm{~B}$ decays to ${ }_{6}^{12} \\mathrm{C}^{*}$, what is the maximum kinetic energy of the $\\beta$-particle in units of $\\mathrm{MeV}$?\n\n$\\left(1 \\mathrm{u}=931.5 \\mathrm{MeV} / c^{2}\\right.$, where $c$ is the speed of light in vacuum).",
+    "gold": "9"
+  },
+  {
+    "description": "JEE Adv 2017 Paper 1",
+    "index": 11,
+    "subject": "phy",
+    "type": "Integer",
+    "question": "A stationary source emits sound of frequency $f_{0}=492 \\mathrm{~Hz}$. The sound is reflected by a large car approaching the source with a speed of $2 \\mathrm{~ms}^{-1}$. The reflected signal is received by the source and superposed with the original. What will be the beat frequency of the resulting signal in Hz? (Given that the speed of sound in air is $330 \\mathrm{~ms}^{-1}$ and the car reflects the sound at the frequency it has received).",
+    "gold": "6"
+  },
+  {
+    "description": "JEE Adv 2019 Paper 2",
+    "index": 1,
+    "subject": "phy",
+    "type": "MCQ(multiple)",
+    "question": "A thin and uniform rod of mass $M$ and length $L$ is held vertical on a floor with large friction. The rod is released from rest so that it falls by rotating about its contact-point with the floor without slipping. Which of the following statement(s) is/are correct, when the rod makes an angle $60^{\\circ}$ with vertical?\n\n[ $g$ is the acceleration due to gravity]\n\n(A) The angular speed of the rod will be $\\sqrt{\\frac{3 g}{2 L}}$\n\n(B) The angular acceleration of the rod will be $\\frac{2 g}{L}$\n\n(C) The radial acceleration of the rod's center of mass will be $\\frac{3 g}{4}$\n\n(D) The normal reaction force from the floor on the rod will be $\\frac{M g}{16}$",
+    "gold": "ACD"
+  },
+  {
+    "description": "JEE Adv 2021 Paper 2",
+    "index": 12,
+    "subject": "phy",
+    "type": "Numeric",
+    "question": "In a circuit, a metal filament lamp is connected in series with a capacitor of capacitance $\\mathrm{C} \\mu F$ across a $200 \\mathrm{~V}, 50 \\mathrm{~Hz}$ supply. The power consumed by the lamp is $500 \\mathrm{~W}$ while the voltage drop across it is $100 \\mathrm{~V}$. Assume that there is no inductive load in the circuit. Take rms values of the voltages. The magnitude of the phase-angle (in degrees) between the current and the supply voltage is $\\varphi$. Assume, $\\pi \\sqrt{3} \\approx 5$. What is the value of $\\varphi$?",
+    "gold": "60"
+  },
+  {
+    "description": "JEE Adv 2018 Paper 2",
+    "index": 13,
+    "subject": "phy",
+    "type": "Numeric",
+    "question": "In a photoelectric experiment a parallel beam of monochromatic light with power of $200 \\mathrm{~W}$ is incident on a perfectly absorbing cathode of work function $6.25 \\mathrm{eV}$. The frequency of light is just above the threshold frequency so that the photoelectrons are emitted with negligible kinetic energy. Assume that the photoelectron emission efficiency is $100 \\%$. A potential difference of $500 \\mathrm{~V}$ is applied between the cathode and the anode. All the emitted electrons are incident normally on the anode and are absorbed. The anode experiences a force $F=n \\times 10^{-4} N$ due to the impact of the electrons. What is the value of $n$?\n\nMass of the electron $m_{e}=9 \\times 10^{-31} \\mathrm{~kg}$ and $1.0 \\mathrm{eV}=1.6 \\times 10^{-19} \\mathrm{~J}$.",
+    "gold": "24"
+  },
+  {
+    "description": "JEE Adv 2021 Paper 2",
+    "index": 34,
+    "subject": "chem",
+    "type": "MCQ",
+    "question": "The reaction of $\\mathrm{K}_3\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right]$ with freshly prepared $\\mathrm{FeSO}_4$ solution produces a dark blue precipitate called Turnbull's blue. Reaction of $\\mathrm{K}_4\\left[\\mathrm{Fe}(\\mathrm{CN})_6\\right]$ with the $\\mathrm{FeSO}_4$ solution in complete absence of air produces a white precipitate $\\mathbf{X}$, which turns blue in air. Mixing the $\\mathrm{FeSO}_4$ solution with $\\mathrm{NaNO}_3$, followed by a slow addition of concentrated $\\mathrm{H}_2 \\mathrm{SO}_4$ through the side of the test tube produces a brown ring. Among the following, the brown ring is due to the formation of\n\n(A) $\\left[\\mathrm{Fe}(\\mathrm{NO})_{2}\\left(\\mathrm{SO}_{4}\\right)_{2}\\right]^{2-}$\n\n(B) $\\left[\\mathrm{Fe}(\\mathrm{NO})_{2}\\left(\\mathrm{H}_{2} \\mathrm{O}\\right)_{4}\\right]^{3+}$\n\n(C) $\\left[\\mathrm{Fe}(\\mathrm{NO})_{4}\\left(\\mathrm{SO}_{4}\\right)_{2}\\right]$\n\n(D) $\\left[\\mathrm{Fe}(\\mathrm{NO})\\left(\\mathrm{H}_{2} \\mathrm{O}\\right)_{5}\\right]^{2+}$",
+    "gold": "D"
+  },
+  {
+    "description": "JEE Adv 2017 Paper 1",
+    "index": 26,
+    "subject": "chem",
+    "type": "Integer",
+    "question": "A crystalline solid of a pure substance has a face-centred cubic structure with a cell edge of $400 \\mathrm{pm}$. If the density of the substance in the crystal is $8 \\mathrm{~g} \\mathrm{~cm}^{-3}$, then the number of atoms present in $256 \\mathrm{~g}$ of the crystal is $N \\times 10^{24}$. What is the value of $N$?",
+    "gold": "2"
+  },
+  {
+    "description": "JEE Adv 2022 Paper 2",
+    "index": 19,
+    "subject": "phy",
+    "type": "Integer",
+    "question": "A particle of mass $1 \\mathrm{~kg}$ is subjected to a force which depends on the position as $\\vec{F}=$ $-k(x \\hat{i}+y \\hat{j}) k g \\mathrm{ks}^{-2}$ with $k=1 \\mathrm{~kg} \\mathrm{~s}^{-2}$. At time $t=0$, the particle's position $\\vec{r}=$ $\\left(\\frac{1}{\\sqrt{2}} \\hat{i}+\\sqrt{2} \\hat{j}\\right) m$ and its velocity $\\vec{v}=\\left(-\\sqrt{2} \\hat{i}+\\sqrt{2} \\hat{j}+\\frac{2}{\\pi} \\hat{k}\\right) m s^{-1}$. Let $v_{x}$ and $v_{y}$ denote the $x$ and the $y$ components of the particle's velocity, respectively. Ignore gravity. When $z=0.5 \\mathrm{~m}$, what is the value of $\\left(x v_{y}-y v_{x}\\right)$ in $m^{2} s^{-1}$?",
+    "gold": "3"
+  },
+  {
+    "description": "JEE Adv 2023 Paper 2",
+    "index": 12,
+    "subject": "math",
+    "type": "Integer",
+    "question": "$R=\\left\\{\\left(\\begin{array}{lll}a & 3 & b \\\\ c & 2 & d \\\\ 0 & 5 & 0\\end{array}\\right): a, b, c, d \\in\\{0,3,5,7,11,13,17,19\\}\\right\\}$. Then what is the number of invertible matrices in $R$?",
+    "gold": "3780"
+  },
+  {
+    "description": "JEE Adv 2020 Paper 2",
+    "index": 4,
+    "subject": "phy",
+    "type": "Integer",
+    "question": "A hot air balloon is carrying some passengers, and a few sandbags of mass $1 \\mathrm{~kg}$ each so that its total mass is $480 \\mathrm{~kg}$. Its effective volume giving the balloon its buoyancy is $V$. The balloon is floating at an equilibrium height of $100 \\mathrm{~m}$. When $N$ number of sandbags are thrown out, the balloon rises to a new equilibrium height close to $150 \\mathrm{~m}$ with its volume $V$ remaining unchanged. If the variation of the density of air with height $h$ from the ground is $\\rho(h)=\\rho_{0} e^{-\\frac{h}{h_{0}}}$, where $\\rho_{0}=1.25 \\mathrm{~kg} \\mathrm{~m}^{-3}$ and $h_{0}=6000 \\mathrm{~m}$, what is the value of $N$?",
+    "gold": "4"
+  },
+  {
+    "description": "JEE Adv 2021 Paper 2",
+    "index": 36,
+    "subject": "chem",
+    "type": "Integer",
+    "question": "Consider a helium (He) atom that absorbs a photon of wavelength $330 \\mathrm{~nm}$. What is the change in the velocity (in $\\mathrm{cm} \\mathrm{s}^{-1}$ ) of He atom after the photon absorption?\n\n(Assume: Momentum is conserved when photon is absorbed.\n\nUse: Planck constant $=6.6 \\times 10^{-34} \\mathrm{~J} \\mathrm{~s}$, Avogadro number $=6 \\times 10^{23} \\mathrm{~mol}^{-1}$, Molar mass of $\\mathrm{He}=4 \\mathrm{~g} \\mathrm{~mol}^{-1}$ )",
+    "gold": "30"
+  },
+  {
+    "description": "JEE Adv 2022 Paper 2",
+    "index": 11,
+    "subject": "math",
+    "type": "MCQ(multiple)",
+    "question": "Let $\\bar{z}$ denote the complex conjugate of a complex number $z$. If $z$ is a non-zero complex number for which both real and imaginary parts of\n\n\\[\n(\\bar{z})^{2}+\\frac{1}{z^{2}}\n\\]\n\nare integers, then which of the following is/are possible value(s) of $|z|$ ?\n\n(A) $\\left(\\frac{43+3 \\sqrt{205}}{2}\\right)^{\\frac{1}{4}}$\n\n(B) $\\left(\\frac{7+\\sqrt{33}}{4}\\right)^{\\frac{1}{4}}$\n\n(C) $\\left(\\frac{9+\\sqrt{65}}{4}\\right)^{\\frac{1}{4}}$\n\n(D) $\\left(\\frac{7+\\sqrt{13}}{6}\\right)^{\\frac{1}{4}}$",
+    "gold": "A"
+  },
+  {
+    "description": "JEE Adv 2023 Paper 2",
+    "index": 21,
+    "subject": "phy",
+    "type": "MCQ",
+    "question": "An ideal gas is in thermodynamic equilibrium. The number of degrees of freedom of a molecule of the gas is $n$. The internal energy of one mole of the gas is $U_{n}$ and the speed of sound in the gas is $\\mathrm{v}_{n}$. At a fixed temperature and pressure, which of the following is the correct option?\n\n\n\n(A) $v_{3}<v_{6}$ and $U_{3}>U_{6}$\n\n\n\n(B) $v_{5}>v_{3}$ and $U_{3}>U_{5}$\n\n\n\n(C) $v_{5}>v_{7}$ and $U_{5}<U_{7}$\n\n\n\n(D) $v_{6}<v_{7}$ and $U_{6}<U_{7}$",
+    "gold": "C"
+  },
+  {
+    "description": "JEE Adv 2018 Paper 2",
+    "index": 14,
+    "subject": "phy",
+    "type": "Numeric",
+    "question": "Consider a hydrogen-like ionized atom with atomic number $Z$ with a single electron. In the emission spectrum of this atom, the photon emitted in the $n=2$ to $n=1$ transition has energy $74.8 \\mathrm{eV}$ higher than the photon emitted in the $n=3$ to $n=2$ transition. The ionization energy of the hydrogen atom is $13.6 \\mathrm{eV}$. What is the value of $Z$?",
+    "gold": "3"
+  },
+  {
+    "description": "JEE Adv 2017 Paper 1",
+    "index": 47,
+    "subject": "math",
+    "type": "Integer",
+    "question": "Words of length 10 are formed using the letters $A, B, C, D, E, F, G, H, I, J$. Let $x$ be the number of such words where no letter is repeated; and let $y$ be the number of such words where exactly one letter is repeated twice and no other letter is repeated. Then, what is the value of $\\frac{y}{9 x}$?",
+    "gold": "5"
+  },
+  {
+    "description": "JEE Adv 2017 Paper 1",
+    "index": 23,
+    "subject": "chem",
+    "type": "MCQ(multiple)",
+    "question": "Addition of excess aqueous ammonia to a pink coloured aqueous solution of $\\mathrm{MCl}_{2} \\cdot 6 \\mathrm{H}_{2} \\mathrm{O}$ $(\\mathbf{X})$ and $\\mathrm{NH}_{4} \\mathrm{Cl}$ gives an octahedral complex $\\mathbf{Y}$ in the presence of air. In aqueous solution, complex $\\mathbf{Y}$ behaves as 1:3 electrolyte. The reaction of $\\mathbf{X}$ with excess $\\mathrm{HCl}$ at room temperature results in the formation of a blue coloured complex $\\mathbf{Z}$. The calculated spin only magnetic moment of $\\mathbf{X}$ and $\\mathbf{Z}$ is 3.87 B.M., whereas it is zero for complex $\\mathbf{Y}$.\n\nAmong the following options, which statement(s) is(are) correct?\n\n[A] Addition of silver nitrate to $\\mathbf{Y}$ gives only two equivalents of silver chloride\n\n[B] The hybridization of the central metal ion in $\\mathbf{Y}$ is $\\mathrm{d}^{2} \\mathrm{sp}^{3}$\n\n[C] $\\mathbf{Z}$ is a tetrahedral complex\n\n[D] When $\\mathbf{X}$ and $\\mathbf{Z}$ are in equilibrium at $0^{\\circ} \\mathrm{C}$, the colour of the solution is pink",
+    "gold": "BCD"
+  },
+  {
+    "description": "JEE Adv 2023 Paper 2",
+    "index": 6,
+    "subject": "math",
+    "type": "MCQ(multiple)",
+    "question": "Let $f:(0,1) \\rightarrow \\mathbb{R}$ be the function defined as $f(x)=[4 x]\\left(x-\\frac{1}{4}\\right)^{2}\\left(x-\\frac{1}{2}\\right)$, where $[x]$ denotes the greatest integer less than or equal to $x$. Then which of the following statements is(are) true?\n\n\n\n(A) The function $f$ is discontinuous exactly at one point in $(0,1)$\n\n\n\n(B) There is exactly one point in $(0,1)$ at which the function $f$ is continuous but NOT differentiable\n\n\n\n(C) The function $f$ is NOT differentiable at more than three points in $(0,1)$\n\n\n\n(D) The minimum value of the function $f$ is $-\\frac{1}{512}$",
+    "gold": "AB"
+  },
+  {
+    "description": "JEE Adv 2022 Paper 1",
+    "index": 10,
+    "subject": "math",
+    "type": "MCQ(multiple)",
+    "question": "Let $a_{1}, a_{2}, a_{3}, \\ldots$ be an arithmetic progression with $a_{1}=7$ and common difference 8 . Let $T_{1}, T_{2}, T_{3}, \\ldots$ be such that $T_{1}=3$ and $T_{n+1}-T_{n}=a_{n}$ for $n \\geq 1$. Then, which of the following is/are TRUE ?\n\n(A) $T_{20}=1604$\n\n(B) $\\sum_{k=1}^{20} T_{k}=10510$\n\n(C) $T_{30}=3454$\n\n(D) $\\sum_{k=1}^{30} T_{k}=35610$",
+    "gold": "BC"
+  },
+  {
+    "description": "JEE Adv 2020 Paper 1",
+    "index": 49,
+    "subject": "math",
+    "type": "Numeric",
+    "question": "Let $m$ be the minimum possible value of $\\log _{3}\\left(3^{y_{1}}+3^{y_{2}}+3^{y_{3}}\\right)$, where $y_{1}, y_{2}, y_{3}$ are real numbers for which $y_{1}+y_{2}+y_{3}=9$. Let $M$ be the maximum possible value of $\\left(\\log _{3} x_{1}+\\log _{3} x_{2}+\\log _{3} x_{3}\\right)$, where $x_{1}, x_{2}, x_{3}$ are positive real numbers for which $x_{1}+x_{2}+x_{3}=9$. Then what is the value of $\\log _{2}\\left(m^{3}\\right)+\\log _{3}\\left(M^{2}\\right)$?",
+    "gold": "8"
+  },
+  {
+    "description": "JEE Adv 2018 Paper 1",
+    "index": 43,
+    "subject": "math",
+    "type": "Numeric",
+    "question": "What is the value of\n\n\\[\n\\left(\\left(\\log _{2} 9\\right)^{2}\\right)^{\\frac{1}{\\log _{2}\\left(\\log _{2} 9\\right)}} \\times(\\sqrt{7})^{\\frac{1}{\\log _{4} 7}}\n\\]?",
+    "gold": "8"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 2",
+    "index": 2,
+    "subject": "phy",
+    "type": "MCQ",
+    "question": "An accident in a nuclear laboratory resulted in deposition of a certain amount of radioactive material of half-life 18 days inside the laboratory. Tests revealed that the radiation was 64 times more than the permissible level required for safe operation of the laboratory. What is the minimum number of days after which the laboratory can be considered safe for use?\n\n(A) 64\n\n(B) 90\n\n(C) 108\n\n(D) 120",
+    "gold": "C"
+  },
+  {
+    "description": "JEE Adv 2019 Paper 1",
+    "index": 3,
+    "subject": "phy",
+    "type": "MCQ",
+    "question": "A current carrying wire heats a metal rod. The wire provides a constant power $(P)$ to the rod. The metal rod is enclosed in an insulated container. It is observed that the temperature $(T)$ in the metal rod changes with time $(t)$ as\n\n\\[\nT(t)=T_{0}\\left(1+\\beta t^{\\frac{1}{4}}\\right)\n\\]\n\nwhere $\\beta$ is a constant with appropriate dimension while $T_{0}$ is a constant with dimension of temperature. The heat capacity of the metal is,\n\n(A) $\\frac{4 P\\left(T(t)-T_{0}\\right)^{3}}{\\beta^{4} T_{0}^{4}}$\n\n(B) $\\frac{4 P\\left(T(t)-T_{0}\\right)^{4}}{\\beta^{4} T_{0}^{5}}$\n\n(C) $\\frac{4 P\\left(T(t)-T_{0}\\right)^{2}}{\\beta^{4} T_{0}^{3}}$\n\n(D) $\\frac{4 P\\left(T(t)-T_{0}\\right)}{\\beta^{4} T_{0}^{2}}$",
+    "gold": "A"
+  },
+  {
+    "description": "JEE Adv 2022 Paper 1",
+    "index": 46,
+    "subject": "chem",
+    "type": "MCQ(multiple)",
+    "question": "The correct option(s) related to adsorption processes is(are)\n\n(A) Chemisorption results in a unimolecular layer.\n\n(B) The enthalpy change during physisorption is in the range of 100 to $140 \\mathrm{~kJ} \\mathrm{~mol}^{-1}$.\n\n(C) Chemisorption is an endothermic process.\n\n(D) Lowering the temperature favors physisorption processes.",
+    "gold": "AD"
+  },
+  {
+    "description": "JEE Adv 2022 Paper 2",
+    "index": 53,
+    "subject": "chem",
+    "type": "MCQ",
+    "question": "The reaction of $\\mathrm{Pb}\\left(\\mathrm{NO}_{3}\\right)_{2}$ and $\\mathrm{NaCl}$ in water produces a precipitate that dissolves upon the addition of $\\mathrm{HCl}$ of appropriate concentration. The dissolution of the precipitate is due to the formation of\n\n(A) $\\mathrm{PbCl}_{2}$\n\n(B) $\\mathrm{PbCl}_{4}$\n\n(C) $\\left[\\mathrm{PbCl}_{4}\\right]^{2-}$\n\n(D) $\\left[\\mathrm{PbCl}_{6}\\right]^{2-}$",
+    "gold": "C"
+  },
+  {
+    "description": "JEE Adv 2019 Paper 1",
+    "index": 38,
+    "subject": "math",
+    "type": "MCQ",
+    "question": "Let\n\n\\[\nM=\\left[\\begin{array}{cc}\n\n\\sin ^{4} \\theta & -1-\\sin ^{2} \\theta \\\\\n\n1+\\cos ^{2} \\theta & \\cos ^{4} \\theta\n\n\\end{array}\\right]=\\alpha I+\\beta M^{-1}\n\\]\n\nwhere $\\alpha=\\alpha(\\theta)$ and $\\beta=\\beta(\\theta)$ are real numbers, and $I$ is the $2 \\times 2$ identity matrix. If\n\n$\\alpha^{*}$ is the minimum of the set $\\{\\alpha(\\theta): \\theta \\in[0,2 \\pi)\\}$ and\n\n$\\beta^{*}$ is the minimum of the set $\\{\\beta(\\theta): \\theta \\in[0,2 \\pi)\\}$\n\nthen the value of $\\alpha^{*}+\\beta^{*}$ is\n\n(A) $-\\frac{37}{16}$\n\n(B) $-\\frac{31}{16}$\n\n(C) $-\\frac{29}{16}$\n\n(D) $-\\frac{17}{16}$",
+    "gold": "C"
+  },
+  {
+    "description": "JEE Adv 2021 Paper 2",
+    "index": 46,
+    "subject": "math",
+    "type": "Numeric",
+    "question": "Let $f_1:(0, \\infty) \\rightarrow \\mathbb{R}$ and $f_2:(0, \\infty) \\rightarrow \\mathbb{R}$ be defined by\n\\[f_1(x)=\\int_0^x \\prod_{j=1}^{21}(t-j)^j d t, x>0\\]\nand\n\\[f_2(x)=98(x-1)^{50}-600(x-1)^{49}+2450, x>0\\]\nwhere, for any positive integer $\\mathrm{n}$ and real numbers $\\mathrm{a}_1, \\mathrm{a}_2, \\ldots, \\mathrm{a}_{\\mathrm{n}}, \\prod_{i=1}^{\\mathrm{n}} \\mathrm{a}_i$ denotes the product of $\\mathrm{a}_1, \\mathrm{a}_2, \\ldots, \\mathrm{a}_{\\mathrm{n}}$. Let $\\mathrm{m}_i$ and $\\mathrm{n}_i$, respectively, denote the number of points of local minima and the number of points of local maxima of function $f_i, i=1,2$, in the interval $(0, \\infty)$. What is the value of $6 m_{2}+4 n_{2}+8 m_{2} n_{2}$?",
+    "gold": "6"
+  },
+  {
+    "description": "JEE Adv 2018 Paper 2",
+    "index": 30,
+    "subject": "chem",
+    "type": "Numeric",
+    "question": "The surface of copper gets tarnished by the formation of copper oxide. $\\mathrm{N}_{2}$ gas was passed to prevent the oxide formation during heating of copper at $1250 \\mathrm{~K}$. However, the $\\mathrm{N}_{2}$ gas contains 1 mole $\\%$ of water vapour as impurity. The water vapour oxidises copper as per the reaction given below:\n\n$2 \\mathrm{Cu}(\\mathrm{s})+\\mathrm{H}_{2} \\mathrm{O}(\\mathrm{g}) \\rightarrow \\mathrm{Cu}_{2} \\mathrm{O}(\\mathrm{s})+\\mathrm{H}_{2}(\\mathrm{~g})$\n\n$p_{\\mathrm{H}_{2}}$ is the minimum partial pressure of $\\mathrm{H}_{2}$ (in bar) needed to prevent the oxidation at $1250 \\mathrm{~K}$. What is the value of $\\ln \\left(p_{\\mathrm{H}_{2}}\\right)$?\n\n(Given: total pressure $=1$ bar, $R$ (universal gas constant $)=8 \\mathrm{~J} \\mathrm{~K}^{-1} \\mathrm{~mol}^{-1}, \\ln (10)=2.3 \\cdot \\mathrm{Cu}(\\mathrm{s})$ and $\\mathrm{Cu}_{2} \\mathrm{O}(\\mathrm{s})$ are mutually immiscible.\n\nAt $1250 \\mathrm{~K}: 2 \\mathrm{Cu}(\\mathrm{s})+1 / 2 \\mathrm{O}_{2}(\\mathrm{~g}) \\rightarrow \\mathrm{Cu}_{2} \\mathrm{O}(\\mathrm{s}) ; \\Delta G^{\\theta}=-78,000 \\mathrm{~J} \\mathrm{~mol}^{-1}$\n\n\\[\n\\mathrm{H}_{2}(\\mathrm{~g})+1 / 2 \\mathrm{O}_{2}(\\mathrm{~g}) \\rightarrow \\mathrm{H}_{2} \\mathrm{O}(\\mathrm{g}) ; \\quad \\Delta G^{\\theta}=-1,78,000 \\mathrm{~J} \\mathrm{~mol}^{-1} ; G \\text { is the Gibbs energy) }\n\\]",
+    "gold": "-14.6"
+  },
+  {
+    "description": "JEE Adv 2020 Paper 2",
+    "index": 10,
+    "subject": "phy",
+    "type": "MCQ(multiple)",
+    "question": "In an X-ray tube, electrons emitted from a filament (cathode) carrying current I hit a target (anode) at a distance $d$ from the cathode. The target is kept at a potential $V$ higher than the cathode resulting in emission of continuous and characteristic X-rays. If the filament current $I$ is decreased to $\\frac{I}{2}$, the potential difference $V$ is increased to $2 V$, and the separation distance $d$ is reduced to $\\frac{d}{2}$, then\n\n(A) the cut-off wavelength will reduce to half, and the wavelengths of the characteristic $\\mathrm{X}$-rays will remain the same\n\n(B) the cut-off wavelength as well as the wavelengths of the characteristic X-rays will remain the same\n\n(C) the cut-off wavelength will reduce to half, and the intensities of all the $\\mathrm{X}$-rays will decrease\n\n(D) the cut-off wavelength will become two times larger, and the intensity of all the X-rays will decrease",
+    "gold": "AC"
+  },
+  {
+    "description": "JEE Adv 2017 Paper 2",
+    "index": 43,
+    "subject": "math",
+    "type": "MCQ",
+    "question": "Three randomly chosen nonnegative integers $x, y$ and $z$ are found to satisfy the equation $x+y+z=10$. Then the probability that $z$ is even, is\n\n[A] $\\frac{36}{55}$\n\n[B] $\\frac{6}{11}$\n\n[C] $\\frac{1}{2}$\n\n[D] $\\frac{5}{11}$",
+    "gold": "B"
+  },
+  {
+    "description": "JEE Adv 2019 Paper 1",
+    "index": 54,
+    "subject": "math",
+    "type": "Numeric",
+    "question": "Three lines are given by\n\n\\[\n\\vec{r} & =\\lambda \\hat{i}, \\lambda \\in \\mathbb{R}\n\\]\n\\[\\vec{r} & =\\mu(\\hat{i}+\\hat{j}), \\mu \\in \\mathbb{R}\n\\]\n \\[\n\\vec{r} =v(\\hat{i}+\\hat{j}+\\hat{k}), v \\in \\mathbb{R}.\n\\]\n\nLet the lines cut the plane $x+y+z=1$ at the points $A, B$ and $C$ respectively. If the area of the triangle $A B C$ is $\\triangle$ then what is the value of $(6 \\Delta)^{2}$?",
+    "gold": "0.75"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 1",
+    "index": 27,
+    "subject": "chem",
+    "type": "MCQ(multiple)",
+    "question": "The compound(s) with TWO lone pairs of electrons on the central atom is(are)\n\n(A) $\\mathrm{BrF}_{5}$\n\n(B) $\\mathrm{ClF}_{3}$\n\n(C) $\\mathrm{XeF}_{4}$\n\n(D) $\\mathrm{SF}_{4}$",
+    "gold": "BC"
+  },
+  {
+    "description": "JEE Adv 2023 Paper 1",
+    "index": 16,
+    "subject": "math",
+    "type": "MCQ",
+    "question": "Let $\\ell_{1}$ and $\\ell_{2}$ be the lines $\\vec{r}_{1}=\\lambda(\\hat{i}+\\hat{j}+\\hat{k})$ and $\\vec{r}_{2}=(\\hat{j}-\\hat{k})+\\mu(\\hat{i}+\\hat{k})$, respectively. Let $X$ be the set of all the planes $H$ that contain the line $\\ell_{1}$. For a plane $H$, let $d(H)$ denote the smallest possible distance between the points of $\\ell_{2}$ and $H$. Let $H_{0}$ be a plane in $X$ for which $d\\left(H_{0}\\right)$ is the maximum value of $d(H)$ as $H$ varies over all planes in $X$.\n\n\n\nMatch each entry in List-I to the correct entries in List-II.\n\n\n\n\\textbf{List-I}\n\n\n\n(P) The value of $d\\left(H_{0}\\right)$ is\n\n\n\n(Q) The distance of the point $(0,1,2)$ from $H_{0}$ is\n\n\n\n(R) The distance of origin from $H_{0}$ is\n\n\n\n(S) The distance of origin from the point of intersection of planes $y=z, x=1$ and $H_{0}$ is\n\n\n\n\\textbf{List-II}\n\n\n\n(1) $\\sqrt{3}$\n\n\n\n(2) $\\frac{1}{\\sqrt{3}}$\n\n\n\n(3) 0\n\n\n\n(4) $\\sqrt{2}$\n\n\n\n(5) $\\frac{1}{\\sqrt{2}}$\n\n\n\nThe correct option is:\n\n\n\n(A) $(P) \\rightarrow(2) \\quad(Q) \\rightarrow(4) \\quad(R) \\rightarrow(5) \\quad(S) \\rightarrow(1)$\n\n\n\n(B) $(P) \\rightarrow(5) \\quad(Q) \\rightarrow(4) \\quad(R) \\rightarrow(3) \\quad(S) \\rightarrow$ (1)\n\n\n\n(C) $(P) \\rightarrow(2) \\quad(Q) \\rightarrow(1) \\quad(R) \\rightarrow(3) \\quad(S) \\rightarrow$ (2)\n\n\n\n(D) $(P) \\rightarrow(5) \\quad(Q) \\rightarrow(1) \\quad(R) \\rightarrow(4) \\quad(S) \\rightarrow(2)$",
+    "gold": "B"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 1",
+    "index": 45,
+    "subject": "math",
+    "type": "MCQ(multiple)",
+    "question": "In a triangle $X Y Z$, let $x, y, z$ be the lengths of sides opposite to the angles $X, Y, Z$, respectively, and $2 s=x+y+z$. If $\\frac{s-x}{4}=\\frac{s-y}{3}=\\frac{s-z}{2}$ and area of incircle of the triangle $X Y Z$ is $\\frac{8 \\pi}{3}$, then\n\n(A) area of the triangle $X Y Z$ is $6 \\sqrt{6}$\n\n(B) the radius of circumcircle of the triangle $X Y Z$ is $\\frac{35}{6} \\sqrt{6}$\n\n(C) $\\sin \\frac{X}{2} \\sin \\frac{Y}{2} \\sin \\frac{Z}{2}=\\frac{4}{35}$\n\n(D) $\\sin ^{2}\\left(\\frac{X+Y}{2}\\right)=\\frac{3}{5}$",
+    "gold": "ACD"
+  },
+  {
+    "description": "JEE Adv 2017 Paper 2",
+    "index": 21,
+    "subject": "chem",
+    "type": "MCQ",
+    "question": "The standard state Gibbs free energies of formation of $\\mathrm{C}$ (graphite) and $C$ (diamond) at $\\mathrm{T}=298 \\mathrm{~K}$ are\n\n\\[\n\\begin{gathered}\n\n\\Delta_{f} G^{o}[\\mathrm{C}(\\text { graphite })]=0 \\mathrm{~kJ} \\mathrm{~mol} \\\\\n\n\\Delta_{f} G^{o}[\\mathrm{C}(\\text { diamond })]=2.9 \\mathrm{~kJ} \\mathrm{~mol}^{-1} .\n\n\\end{gathered}\n\\]\n\nThe standard state means that the pressure should be 1 bar, and substance should be pure at a given temperature. The conversion of graphite [ C(graphite)] to diamond [ C(diamond)] reduces its volume by $2 \\times 10^{-6} \\mathrm{~m}^{3} \\mathrm{~mol}^{-1}$. If $\\mathrm{C}$ (graphite) is converted to $\\mathrm{C}$ (diamond) isothermally at $\\mathrm{T}=298 \\mathrm{~K}$, the pressure at which $\\mathrm{C}$ (graphite) is in equilibrium with $\\mathrm{C}($ diamond), is\n\n[Useful information: $1 \\mathrm{~J}=1 \\mathrm{~kg} \\mathrm{~m}^{2} \\mathrm{~s}^{-2} ; 1 \\mathrm{~Pa}=1 \\mathrm{~kg} \\mathrm{~m}^{-1} \\mathrm{~s}^{-2} ; 1$ bar $=10^{5} \\mathrm{~Pa}$ ]\n\n[A] 14501 bar\n\n[B] 58001 bar\n\n[C] 1450 bar\n\n[D] 29001 bar",
+    "gold": "A"
+  },
+  {
+    "description": "JEE Adv 2019 Paper 1",
+    "index": 35,
+    "subject": "chem",
+    "type": "Numeric",
+    "question": "Consider the kinetic data given in the following table for the reaction $\\mathrm{A}+\\mathrm{B}+\\mathrm{C} \\rightarrow$ Product.\n\n\\begin{center}\n\n\\begin{tabular}{|c|c|c|c|c|}\n\n\\hline\n\nExperiment No. & $\\begin{array}{c}{[\\mathrm{A}]} \\\\ \\left(\\mathrm{mol} \\mathrm{dm}^{-3}\\right)\\end{array}$ & $\\begin{array}{c}{[\\mathrm{B}]} \\\\ \\left(\\mathrm{mol} \\mathrm{dm}^{-3}\\right)\\end{array}$ & $\\begin{array}{c}{[\\mathrm{C}]} \\\\ \\left(\\mathrm{mol} \\mathrm{dm}^{-3}\\right)\\end{array}$ & $\\begin{array}{c}\\text { Rate of reaction } \\\\ \\left(\\mathrm{mol} \\mathrm{dm}^{-3} \\mathrm{~s}^{-1}\\right)\\end{array}$ \\\\\n\n\\hline\n\n1 & 0.2 & 0.1 & 0.1 & $6.0 \\times 10^{-5}$ \\\\\n\n\\hline\n\n2 & 0.2 & 0.2 & 0.1 & $6.0 \\times 10^{-5}$ \\\\\n\n\\hline\n\n3 & 0.2 & 0.1 & 0.2 & $1.2 \\times 10^{-4}$ \\\\\n\n\\hline\n\n4 & 0.3 & 0.1 & 0.1 & $9.0 \\times 10^{-5}$ \\\\\n\n\\hline\n\n\\end{tabular}\n\n\\end{center}\n\nThe rate of the reaction for $[\\mathrm{A}]=0.15 \\mathrm{~mol} \\mathrm{dm}^{-3},[\\mathrm{~B}]=0.25 \\mathrm{~mol} \\mathrm{dm}^{-3}$ and $[\\mathrm{C}]=0.15 \\mathrm{~mol} \\mathrm{dm}^{-3}$ is found to be $\\mathbf{Y} \\times 10^{-5} \\mathrm{~mol} \\mathrm{dm}^{-3} \\mathrm{~s}^{-1}$. What is the value of $\\mathbf{Y}$?",
+    "gold": "6.75"
+  },
+  {
+    "description": "JEE Adv 2019 Paper 2",
+    "index": 5,
+    "subject": "phy",
+    "type": "MCQ(multiple)",
+    "question": "A mixture of ideal gas containing 5 moles of monatomic gas and 1 mole of rigid diatomic gas is initially at pressure $P_{0}$, volume $V_{0}$, and temperature $T_{0}$. If the gas mixture is adiabatically compressed to a volume $V_{0} / 4$, then the correct statement(s) is/are, (Given $2^{1.2}=2.3 ; 2^{3.2}=9.2 ; R$ is gas constant)\n\n(A) The work $|W|$ done during the process is $13 R T_{0}$\n\n(B) The average kinetic energy of the gas mixture after compression is in between $18 R T_{0}$ and $19 R T_{0}$\n\n(C) The final pressure of the gas mixture after compression is in between $9 P_{0}$ and $10 P_{0}$\n\n(D) Adiabatic constant of the gas mixture is 1.6",
+    "gold": "ACD"
+  },
+  {
+    "description": "JEE Adv 2018 Paper 2",
+    "index": 5,
+    "subject": "phy",
+    "type": "MCQ(multiple)",
+    "question": "In a radioactive decay chain, ${ }_{90}^{232} \\mathrm{Th}$ nucleus decays to ${ }_{82}^{212} \\mathrm{~Pb}$ nucleus. Let $N_{\\alpha}$ and $N_{\\beta}$ be the number of $\\alpha$ and $\\beta^{-}$particles, respectively, emitted in this decay process. Which of the following statements is (are) true?\n\n(A) $N_{\\alpha}=5$\n\n(B) $N_{\\alpha}=6$\n\n(C) $N_{\\beta}=2$\n\n(D) $N_{\\beta}=4$",
+    "gold": "AC"
+  },
+  {
+    "description": "JEE Adv 2023 Paper 1",
+    "index": 9,
+    "subject": "math",
+    "type": "Integer",
+    "question": "Let $n \\geq 2$ be a natural number and $f:[0,1] \\rightarrow \\mathbb{R}$ be the function defined by\n\n\n\n$$\n\nf(x)= \\begin{cases}n(1-2 n x) & \\text { if } 0 \\leq x \\leq \\frac{1}{2 n} \\\\ 2 n(2 n x-1) & \\text { if } \\frac{1}{2 n} \\leq x \\leq \\frac{3}{4 n} \\\\ 4 n(1-n x) & \\text { if } \\frac{3}{4 n} \\leq x \\leq \\frac{1}{n} \\\\ \\frac{n}{n-1}(n x-1) & \\text { if } \\frac{1}{n} \\leq x \\leq 1\\end{cases}\n\n$$\n\n\n\nIf $n$ is such that the area of the region bounded by the curves $x=0, x=1, y=0$ and $y=f(x)$ is 4 , then what is the maximum value of the function $f$?",
+    "gold": "8"
+  },
+  {
+    "description": "JEE Adv 2019 Paper 2",
+    "index": 22,
+    "subject": "chem",
+    "type": "MCQ(multiple)",
+    "question": "The ground state energy of hydrogen atom is $-13.6 \\mathrm{eV}$. Consider an electronic state $\\Psi$ of $\\mathrm{He}^{+}$ whose energy, azimuthal quantum number and magnetic quantum number are $-3.4 \\mathrm{eV}, 2$ and 0 , respectively. Which of the following statement(s) is(are) true for the state $\\Psi$ ?\n\n(A) It is a $4 d$ state\n\n(B) It has 2 angular nodes\n\n(C) It has 3 radial nodes\n\n(D) The nuclear charge experienced by the electron in this state is less than $2 e$, where $e$ is the magnitude of the electronic charge",
+    "gold": "AB"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 2",
+    "index": 42,
+    "subject": "math",
+    "type": "MCQ",
+    "question": "Let $P$ be the image of the point $(3,1,7)$ with respect to the plane $x-y+z=3$. Then the equation of the plane passing through $P$ and containing the straight line $\\frac{x}{1}=\\frac{y}{2}=\\frac{z}{1}$ is\n\n(A) $x+y-3 z=0$\n\n(B) $3 x+z=0$\n\n(C) $x-4 y+7 z=0$\n\n(D) $2 x-y=0$",
+    "gold": "C"
+  },
+  {
+    "description": "JEE Adv 2020 Paper 1",
+    "index": 20,
+    "subject": "chem",
+    "type": "MCQ",
+    "question": "Which of the following liberates $\\mathrm{O}_{2}$ upon hydrolysis?\n\n(A) $\\mathrm{Pb}_{3} \\mathrm{O}_{4}$\n\n(B) $\\mathrm{KO}_{2}$\n\n(C) $\\mathrm{Na}_{2} \\mathrm{O}_{2}$\n\n(D) $\\mathrm{Li}_{2} \\mathrm{O}_{2}$",
+    "gold": "B"
+  },
+  {
+    "description": "JEE Adv 2020 Paper 2",
+    "index": 2,
+    "subject": "phy",
+    "type": "Integer",
+    "question": "A train with cross-sectional area $S_{t}$ is moving with speed $v_{t}$ inside a long tunnel of cross-sectional area $S_{0}\\left(S_{0}=4 S_{t}\\right)$. Assume that almost all the air (density $\\rho$ ) in front of the train flows back between its sides and the walls of the tunnel. Also, the air flow with respect to the train is steady and laminar. Take the ambient pressure and that inside the train to be $p_{0}$. If the pressure in the region between the sides of the train and the tunnel walls is $p$, then $p_{0}-p=\\frac{7}{2 N} \\rho v_{t}^{2}$. What is the value of $N$?",
+    "gold": "9"
+  },
+  {
+    "description": "JEE Adv 2019 Paper 1",
+    "index": 1,
+    "subject": "phy",
+    "type": "MCQ",
+    "question": "Consider a spherical gaseous cloud of mass density $\\rho(r)$ in free space where $r$ is the radial distance from its center. The gaseous cloud is made of particles of equal mass $m$ moving in circular orbits about the common center with the same kinetic energy $K$. The force acting on the particles is their mutual gravitational force. If $\\rho(r)$ is constant in time, the particle number density $n(r)=\\rho(r) / m$ is\n\n[ $G$ is universal gravitational constant]\n\n(A) $\\frac{K}{2 \\pi r^{2} m^{2} G}$\n\n(B) $\\frac{K}{\\pi r^{2} m^{2} G}$\n\n(C) $\\frac{3 K}{\\pi r^{2} m^{2} G}$\n\n(D) $\\frac{K}{6 \\pi r^{2} m^{2} G}$",
+    "gold": "A"
+  },
+  {
+    "description": "JEE Adv 2021 Paper 1",
+    "index": 5,
+    "subject": "phy",
+    "type": "Numeric",
+    "question": "A projectile is thrown from a point $\\mathrm{O}$ on the ground at an angle $45^{\\circ}$ from the vertical and with a speed $5 \\sqrt{2} \\mathrm{~m} / \\mathrm{s}$. The projectile at the highest point of its trajectory splits into two equal parts. One part falls vertically down to the ground, $0.5 \\mathrm{~s}$ after the splitting. The other part, $t$ seconds after the splitting, falls to the ground at a distance $x$ meters from the point $\\mathrm{O}$. The acceleration due to gravity $g=10 \\mathrm{~m} / \\mathrm{s}^2$. What is the value of $t$?",
+    "gold": "0.5"
+  },
+  {
+    "description": "JEE Adv 2020 Paper 2",
+    "index": 16,
+    "subject": "phy",
+    "type": "Numeric",
+    "question": "A cubical solid aluminium (bulk modulus $=-V \\frac{d P}{d V}=70 \\mathrm{GPa}$ block has an edge length of 1 m on the surface of the earth. It is kept on the floor of a $5 \\mathrm{~km}$ deep ocean. Taking the average density of water and the acceleration due to gravity to be $10^{3} \\mathrm{~kg} \\mathrm{~m}^{-3}$ and $10 \\mathrm{~ms}^{-2}$, respectively, what is the change in the edge length of the block in $\\mathrm{mm}$?",
+    "gold": "0.24"
+  },
+  {
+    "description": "JEE Adv 2023 Paper 1",
+    "index": 24,
+    "subject": "phy",
+    "type": "MCQ",
+    "question": "Two satellites $\\mathrm{P}$ and $\\mathrm{Q}$ are moving in different circular orbits around the Earth (radius $R$ ). The heights of $\\mathrm{P}$ and $\\mathrm{Q}$ from the Earth surface are $h_{\\mathrm{P}}$ and $h_{\\mathrm{Q}}$, respectively, where $h_{\\mathrm{P}}=R / 3$. The accelerations of $\\mathrm{P}$ and $\\mathrm{Q}$ due to Earth's gravity are $g_{\\mathrm{P}}$ and $g_{\\mathrm{Q}}$, respectively. If $g_{\\mathrm{P}} / g_{\\mathrm{Q}}=36 / 25$, what is the value of $h_{\\mathrm{Q}}$ ?\n\n\n\n(A) $3 R / 5$\n\n\n\n(B) $R / 6$\n\n\n\n(C) $6 R / 5$\n\n\n\n(D) $5 R / 6$",
+    "gold": "A"
+  },
+  {
+    "description": "JEE Adv 2020 Paper 2",
+    "index": 21,
+    "subject": "chem",
+    "type": "Integer",
+    "question": "In the chemical reaction between stoichiometric quantities of $\\mathrm{KMnO}_{4}$ and $\\mathrm{KI}$ in weakly basic solution, what is the number of moles of $\\mathrm{I}_{2}$ released for 4 moles of $\\mathrm{KMnO}_{4}$ consumed?",
+    "gold": "6"
+  },
+  {
+    "description": "JEE Adv 2023 Paper 1",
+    "index": 11,
+    "subject": "math",
+    "type": "Integer",
+    "question": "Let $A=\\left\\{\\frac{1967+1686 i \\sin \\theta}{7-3 i \\cos \\theta}: \\theta \\in \\mathbb{R}\\right\\}$. If $A$ contains exactly one positive integer $n$, then what is the value of $n$?",
+    "gold": "281"
+  },
+  {
+    "description": "JEE Adv 2022 Paper 1",
+    "index": 23,
+    "subject": "phy",
+    "type": "Numeric",
+    "question": "At time $t=0$, a disk of radius $1 \\mathrm{~m}$ starts to roll without slipping on a horizontal plane with an angular acceleration of $\\alpha=\\frac{2}{3} \\mathrm{rads}^{-2}$. A small stone is stuck to the disk. At $t=0$, it is at the contact point of the disk and the plane. Later, at time $t=\\sqrt{\\pi} s$, the stone detaches itself and flies off tangentially from the disk. The maximum height (in $m$ ) reached by the stone measured from the plane is $\\frac{1}{2}+\\frac{x}{10}$. What is the value of $x$? $\\left[\\right.$ Take $\\left.g=10 m s^{-2}.\\right]$",
+    "gold": "0.52"
+  },
+  {
+    "description": "JEE Adv 2018 Paper 2",
+    "index": 44,
+    "subject": "math",
+    "type": "Numeric",
+    "question": "Let $P$ be a matrix of order $3 \\times 3$ such that all the entries in $P$ are from the set $\\{-1,0,1\\}$. Then, what is the maximum possible value of the determinant of $P$?",
+    "gold": "4"
+  },
+  {
+    "description": "JEE Adv 2020 Paper 2",
+    "index": 46,
+    "subject": "math",
+    "type": "MCQ(multiple)",
+    "question": "Let $\\alpha, \\beta, \\gamma, \\delta$ be real numbers such that $\\alpha^{2}+\\beta^{2}+\\gamma^{2} \\neq 0$ and $\\alpha+\\gamma=1$. Suppose the point $(3,2,-1)$ is the mirror image of the point $(1,0,-1)$ with respect to the plane $\\alpha x+\\beta y+\\gamma z=\\delta$. Then which of the following statements is/are TRUE?\n\n(A) $\\alpha+\\beta=2$\n\n(B) $\\delta-\\gamma=3$\n\n(C) $\\delta+\\beta=4$\n\n(D) $\\alpha+\\beta+\\gamma=\\delta$",
+    "gold": "ABC"
+  },
+  {
+    "description": "JEE Adv 2020 Paper 2",
+    "index": 18,
+    "subject": "phy",
+    "type": "Numeric",
+    "question": "A container with $1 \\mathrm{~kg}$ of water in it is kept in sunlight, which causes the water to get warmer than the surroundings. The average energy per unit time per unit area received due to the sunlight is $700 \\mathrm{Wm}^{-2}$ and it is absorbed by the water over an effective area of $0.05 \\mathrm{~m}^{2}$. Assuming that the heat loss from the water to the surroundings is governed by Newton's law of cooling, what will be the difference (in ${ }^{\\circ} \\mathrm{C}$ ) in the temperature of water and the surroundings after a long time? (Ignore effect of the container, and take constant for Newton's law of cooling $=0.001 \\mathrm{~s}^{-1}$, Heat capacity of water $=4200 \\mathrm{~J} \\mathrm{~kg}^{-1} \\mathrm{~K}^{-1}$ )",
+    "gold": "8.33"
+  },
+  {
+    "description": "JEE Adv 2020 Paper 2",
+    "index": 39,
+    "subject": "math",
+    "type": "Integer",
+    "question": "Let $O$ be the centre of the circle $x^{2}+y^{2}=r^{2}$, where $r>\\frac{\\sqrt{5}}{2}$. Suppose $P Q$ is a chord of this circle and the equation of the line passing through $P$ and $Q$ is $2 x+4 y=5$. If the centre of the circumcircle of the triangle $O P Q$ lies on the line $x+2 y=4$, then what is the value of $r$?",
+    "gold": "2"
+  },
+  {
+    "description": "JEE Adv 2023 Paper 2",
+    "index": 27,
+    "subject": "phy",
+    "type": "Integer",
+    "question": "A string of length $1 \\mathrm{~m}$ and mass $2 \\times 10^{-5} \\mathrm{~kg}$ is under tension $T$. When the string vibrates, two successive harmonics are found to occur at frequencies $750 \\mathrm{~Hz}$ and $1000 \\mathrm{~Hz}$. What is the value of tension $T$ in Newton?",
+    "gold": "5"
+  },
+  {
+    "description": "JEE Adv 2018 Paper 2",
+    "index": 45,
+    "subject": "math",
+    "type": "Numeric",
+    "question": "Let $X$ be a set with exactly 5 elements and $Y$ be a set with exactly 7 elements. If $\\alpha$ is the number of one-one functions from $X$ to $Y$ and $\\beta$ is the number of onto functions from $Y$ to $X$, then what is the value of $\\frac{1}{5 !}(\\beta-\\alpha)$?",
+    "gold": "119"
+  },
+  {
+    "description": "JEE Adv 2022 Paper 2",
+    "index": 18,
+    "subject": "math",
+    "type": "MCQ",
+    "question": "For positive integer $n$, define\n\n\\[\nf(n)=n+\\frac{16+5 n-3 n^{2}}{4 n+3 n^{2}}+\\frac{32+n-3 n^{2}}{8 n+3 n^{2}}+\\frac{48-3 n-3 n^{2}}{12 n+3 n^{2}}+\\cdots+\\frac{25 n-7 n^{2}}{7 n^{2}}\n\\]\n\nThen, the value of $\\lim _{n \\rightarrow \\infty} f(n)$ is equal to\n\n(A) $3+\\frac{4}{3} \\log _{e} 7$\n\n(B) $4-\\frac{3}{4} \\log _{e}\\left(\\frac{7}{3}\\right)$\n\n(C) $4-\\frac{4}{3} \\log _{e}\\left(\\frac{7}{3}\\right)$\n\n(D) $3+\\frac{3}{4} \\log _{e} 7$",
+    "gold": "B"
+  },
+  {
+    "description": "JEE Adv 2018 Paper 1",
+    "index": 1,
+    "subject": "phy",
+    "type": "MCQ(multiple)",
+    "question": "The potential energy of a particle of mass $m$ at a distance $r$ from a fixed point $O$ is given by $V(r)=k r^{2} / 2$, where $k$ is a positive constant of appropriate dimensions. This particle is moving in a circular orbit of radius $R$ about the point $O$. If $v$ is the speed of the particle and $L$ is the magnitude of its angular momentum about $O$, which of the following statements is (are) true?\n\n(A) $v=\\sqrt{\\frac{k}{2 m}} R$\n\n(B) $v=\\sqrt{\\frac{k}{m}} R$\n\n(C) $L=\\sqrt{m k} R^{2}$\n\n(D) $L=\\sqrt{\\frac{m k}{2}} R^{2}$",
+    "gold": "BC"
+  },
+  {
+    "description": "JEE Adv 2020 Paper 2",
+    "index": 24,
+    "subject": "chem",
+    "type": "Integer",
+    "question": "An organic compound $\\left(\\mathrm{C}_{8} \\mathrm{H}_{10} \\mathrm{O}_{2}\\right)$ rotates plane-polarized light. It produces pink color with neutral $\\mathrm{FeCl}_{3}$ solution. What is the total number of all the possible isomers for this compound?",
+    "gold": "6"
+  },
+  {
+    "description": "JEE Adv 2021 Paper 2",
+    "index": 4,
+    "subject": "phy",
+    "type": "MCQ(multiple)",
+    "question": "A physical quantity $\\vec{S}$ is defined as $\\vec{S}=(\\vec{E} \\times \\vec{B}) / \\mu_{0}$, where $\\vec{E}$ is electric field, $\\vec{B}$ is magnetic field and $\\mu_{0}$ is the permeability of free space. The dimensions of $\\vec{S}$ are the same as the dimensions of which of the following quantity(ies)?\n\n(A) $\\frac{\\text { Energy }}{\\text { Charge } \\times \\text { Current }}$\n\n(B) $\\frac{\\text { Force }}{\\text { Length } \\times \\text { Time }}$\n\n(C) $\\frac{\\text { Energy }}{\\text { Volume }}$\n\n(D) $\\frac{\\text { Power }}{\\text { Area }}$",
+    "gold": "BD"
+  },
+  {
+    "description": "JEE Adv 2019 Paper 1",
+    "index": 50,
+    "subject": "math",
+    "type": "Numeric",
+    "question": "Let $A P(a ; d)$ denote the set of all the terms of an infinite arithmetic progression with first term $a$ and common difference $d>0$. If\n\n\\[\nA P(1 ; 3) \\cap A P(2 ; 5) \\cap A P(3 ; 7)=A P(a ; d)\n\\]\n\nthen what does $a+d$ equal?",
+    "gold": "157"
+  },
+  {
+    "description": "JEE Adv 2021 Paper 1",
+    "index": 22,
+    "subject": "chem",
+    "type": "MCQ",
+    "question": "The calculated spin only magnetic moments of $\\left[\\mathrm{Cr}\\left(\\mathrm{NH}_{3}\\right)_{6}\\right]^{3+}$ and $\\left[\\mathrm{CuF}_{6}\\right]^{3-}$ in $\\mathrm{BM}$, respectively, are\n\n(Atomic numbers of $\\mathrm{Cr}$ and $\\mathrm{Cu}$ are 24 and 29, respectively)\n\n(A) 3.87 and 2.84\n\n(B) 4.90 and 1.73\n\n(C) 3.87 and 1.73\n\n(D) 4.90 and 2.84",
+    "gold": "A"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 2",
+    "index": 1,
+    "subject": "phy",
+    "type": "MCQ",
+    "question": "The electrostatic energy of $Z$ protons uniformly distributed throughout a spherical nucleus of radius $R$ is given by\n\n\\[\nE=\\frac{3}{5} \\frac{Z(Z-1) e^{2}}{4 \\pi \\varepsilon_{0} R}\n\\]\n\nThe measured masses of the neutron, ${ }_{1}^{1} \\mathrm{H},{ }_{7}^{15} \\mathrm{~N}$ and ${ }_{8}^{15} \\mathrm{O}$ are $1.008665 \\mathrm{u}, 1.007825 \\mathrm{u}$, $15.000109 \\mathrm{u}$ and $15.003065 \\mathrm{u}$, respectively. Given that the radii of both the ${ }_{7}^{15} \\mathrm{~N}$ and ${ }_{8}^{15} \\mathrm{O}$ nuclei are same, $1 \\mathrm{u}=931.5 \\mathrm{MeV} / c^{2}$ ( $c$ is the speed of light) and $e^{2} /\\left(4 \\pi \\varepsilon_{0}\\right)=1.44 \\mathrm{MeV} \\mathrm{fm}$. Assuming that the difference between the binding energies of ${ }_{7}^{15} \\mathrm{~N}$ and ${ }_{8}^{15} \\mathrm{O}$ is purely due to the electrostatic energy, the radius of either of the nuclei is\n\n$\\left(1 \\mathrm{fm}=10^{-15} \\mathrm{~m}\\right)$\n\n(A) $2.85 \\mathrm{fm}$\n\n(B) $3.03 \\mathrm{fm}$\n\n(C) $3.42 \\mathrm{fm}$\n\n(D) $3.80 \\mathrm{fm}$",
+    "gold": "C"
+  },
+  {
+    "description": "JEE Adv 2022 Paper 1",
+    "index": 54,
+    "subject": "chem",
+    "type": "MCQ",
+    "question": "Match the compounds in LIST-I with the observations in LIST-II, and choose the correct option.\n\nLIST-I\n\n(I) Aniline\n(II) $o$-Cresol\n(III) Cysteine\n(IV) Caprolactam\n\nLIST-II\n\n(P) Sodium fusion extract of the compound on boiling with $\\mathrm{FeSO}_{4}$, followed by acidification with conc. $\\mathrm{H}_{2} \\mathrm{SO}_{4}$, gives Prussian blue color.\n(Q) Sodium fusion extract of the compound on treatment with sodium nitroprusside gives blood red color.\n(R) Addition of the compound to a saturated solution of $\\mathrm{NaHCO}_{3}$ results in effervescence.\n(S) The compound reacts with bromine water to give a white precipitate.\n(T) Treating the compound with neutral $\\mathrm{FeCl}_{3}$ solution produces violet color.\n\n(A) $\\mathrm{I} \\rightarrow \\mathrm{P}, \\mathrm{Q}$; II $\\rightarrow \\mathrm{S}$; III $\\rightarrow \\mathrm{Q}$, R; IV $\\rightarrow \\mathrm{P}$\n\n(B) $\\mathrm{I} \\rightarrow \\mathrm{P}$; II $\\rightarrow \\mathrm{R}, \\mathrm{S}$; III $\\rightarrow \\mathrm{R}$; IV $\\rightarrow \\mathrm{Q}, \\mathrm{S}$\n\n(C) $\\mathrm{I} \\rightarrow \\mathrm{Q}, \\mathrm{S}$; II $\\rightarrow \\mathrm{P}, \\mathrm{T}$; III $\\rightarrow \\mathrm{P}$; IV $\\rightarrow \\mathrm{S}$\n\n(D) $\\mathrm{I} \\rightarrow \\mathrm{P}, \\mathrm{S}$; II $\\rightarrow \\mathrm{T}$; III $\\rightarrow \\mathrm{Q}, \\mathrm{R}$; IV $\\rightarrow \\mathrm{P}$",
+    "gold": "D"
+  },
+  {
+    "description": "JEE Adv 2021 Paper 1",
+    "index": 46,
+    "subject": "math",
+    "type": "Numeric",
+    "question": "Consider the lines $\\mathrm{L}_1$ and $\\mathrm{L}_2$ defined by\n$\\mathrm{L}_1: \\mathrm{x} \\sqrt{2}+\\mathrm{y}-1=0$ and $\\mathrm{L}_2: \\mathrm{x} \\sqrt{2}-\\mathrm{y}+1=0$\nFor a fixed constant $\\lambda$, let $\\mathrm{C}$ be the locus of a point $\\mathrm{P}$ such that the product of the distance of $\\mathrm{P}$ from $\\mathrm{L}_1$ and the distance of $\\mathrm{P}$ from $\\mathrm{L}_2$ is $\\lambda^2$. The line $\\mathrm{y}=2 \\mathrm{x}+1$ meets $\\mathrm{C}$ at two points $\\mathrm{R}$ and $\\mathrm{S}$, where the distance between $\\mathrm{R}$ and $\\mathrm{S}$ is $\\sqrt{270}$.\n\nLet the perpendicular bisector of RS meet $\\mathrm{C}$ at two distinct points $\\mathrm{R}^{\\prime}$ and $\\mathrm{S}^{\\prime}$. Let $\\mathrm{D}$ be the square of the distance between $\\mathrm{R}^{\\prime}$ and S'. What is the value of $D$?",
+    "gold": "77.14"
+  },
+  {
+    "description": "JEE Adv 2023 Paper 1",
+    "index": 27,
+    "subject": "phy",
+    "type": "Integer",
+    "question": "In an experiment for determination of the focal length of a thin convex lens, the distance of the object from the lens is $10 \\pm 0.1 \\mathrm{~cm}$ and the distance of its real image from the lens is $20 \\pm 0.2 \\mathrm{~cm}$. The error in the determination of focal length of the lens is $n \\%$. What is the value of $n$?",
+    "gold": "1"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 1",
+    "index": 34,
+    "subject": "chem",
+    "type": "Integer",
+    "question": "In neutral or faintly alkaline solution, 8 moles of permanganate anion quantitatively oxidize thiosulphate anions to produce $\\mathbf{X}$ moles of a sulphur containing product. What is the magnitude of $\\mathbf{X}$?",
+    "gold": "6"
+  },
+  {
+    "description": "JEE Adv 2020 Paper 2",
+    "index": 19,
+    "subject": "chem",
+    "type": "Integer",
+    "question": "The $1^{\\text {st }}, 2^{\\text {nd }}$, and the $3^{\\text {rd }}$ ionization enthalpies, $I_{1}, I_{2}$, and $I_{3}$, of four atoms with atomic numbers $n, n+$ 1, $n+2$, and $n+3$, where $n<10$, are tabulated below. What is the value of $n$ ?\n\n\\begin{center}\n\n\\begin{tabular}{|c|c|c|c|}\n\n\\hline\n\n{$\\begin{array}{c}\\text { Atomic } \\\\\n\n\\text { number }\\end{array}$} & \\multicolumn{3}{|c|}{Ionization Enthalpy $(\\mathrm{kJ} / \\mathrm{mol})$} \\\\\n\n\\cline { 2 - 4 }\n\n & $I_{1}$ & $I_{2}$ & $I_{3}$ \\\\\n\n\\hline\n\n$n$ & 1681 & 3374 & 6050 \\\\\n\n\\hline\n\n$n+1$ & 2081 & 3952 & 6122 \\\\\n\n\\hline\n\n$n+2$ & 496 & 4562 & 6910 \\\\\n\n\\hline\n\n$n+3$ & 738 & 1451 & 7733 \\\\\n\n\\hline\n\n\\end{tabular}\n\n\\end{center}",
+    "gold": "9"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 2",
+    "index": 40,
+    "subject": "math",
+    "type": "MCQ",
+    "question": "The value of $\\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}} \\frac{x^{2} \\cos x}{1+e^{x}} d x$ is equal to\n\n(A) $\\frac{\\pi^{2}}{4}-2$\n\n(B) $\\frac{\\pi^{2}}{4}+2$\n\n(C) $\\pi^{2}-e^{\\frac{\\pi}{2}}$\n\n(D) $\\pi^{2}+e^{\\frac{\\pi}{2}}$",
+    "gold": "A"
+  },
+  {
+    "description": "JEE Adv 2021 Paper 1",
+    "index": 6,
+    "subject": "phy",
+    "type": "Numeric",
+    "question": "A projectile is thrown from a point $\\mathrm{O}$ on the ground at an angle $45^{\\circ}$ from the vertical and with a speed $5 \\sqrt{2} \\mathrm{~m} / \\mathrm{s}$. The projectile at the highest point of its trajectory splits into two equal parts. One part falls vertically down to the ground, $0.5 \\mathrm{~s}$ after the splitting. The other part, $t$ seconds after the splitting, falls to the ground at a distance $x$ meters from the point $\\mathrm{O}$. The acceleration due to gravity $g=10 \\mathrm{~m} / \\mathrm{s}^2$. What is the value of $x$?",
+    "gold": "7.5"
+  },
+  {
+    "description": "JEE Adv 2022 Paper 1",
+    "index": 2,
+    "subject": "math",
+    "type": "Numeric",
+    "question": "Let $\\alpha$ be a positive real number. Let $f: \\mathbb{R} \\rightarrow \\mathbb{R}$ and $g:(\\alpha, \\infty) \\rightarrow \\mathbb{R}$ be the functions defined by\n\n\\[\nf(x)=\\sin \\left(\\frac{\\pi x}{12}\\right) \\quad \\text { and } \\quad g(x)=\\frac{2 \\log _{\\mathrm{e}}(\\sqrt{x}-\\sqrt{\\alpha})}{\\log _{\\mathrm{e}}\\left(e^{\\sqrt{x}}-e^{\\sqrt{\\alpha}}\\right)}\n\\]\n\nThen what is the value of $\\lim _{x \\rightarrow \\alpha^{+}} f(g(x))$?",
+    "gold": "0.5"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 1",
+    "index": 18,
+    "subject": "phy",
+    "type": "Integer",
+    "question": "Two inductors $L_{1}$ (inductance $1 \\mathrm{mH}$, internal resistance $3 \\Omega$ ) and $L_{2}$ (inductance $2 \\mathrm{mH}$, internal resistance $4 \\Omega$ ), and a resistor $R$ (resistance $12 \\Omega$ ) are all connected in parallel across a $5 \\mathrm{~V}$ battery. The circuit is switched on at time $t=0$. What is the ratio of the maximum to the minimum current $\\left(I_{\\max } / I_{\\min }\\right)$ drawn from the battery?",
+    "gold": "8"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 1",
+    "index": 12,
+    "subject": "phy",
+    "type": "MCQ(multiple)",
+    "question": "The position vector $\\vec{r}$ of a particle of mass $m$ is given by the following equation\n\n\\[\n\\vec{r}(t)=\\alpha t^{3} \\hat{i}+\\beta t^{2} \\hat{j}\n\\]\n\nwhere $\\alpha=10 / 3 \\mathrm{~m} \\mathrm{~s}^{-3}, \\beta=5 \\mathrm{~m} \\mathrm{~s}^{-2}$ and $m=0.1 \\mathrm{~kg}$. At $t=1 \\mathrm{~s}$, which of the following statement(s) is(are) true about the particle?\n\n(A) The velocity $\\vec{v}$ is given by $\\vec{v}=(10 \\hat{i}+10 \\hat{j}) \\mathrm{ms}^{-1}$\n\n(B) The angular momentum $\\vec{L}$ with respect to the origin is given by $\\vec{L}=-(5 / 3) \\hat{k} \\mathrm{~N} \\mathrm{~m}$\n\n(C) The force $\\vec{F}$ is given by $\\vec{F}=(\\hat{i}+2 \\hat{j}) \\mathrm{N}$\n\n(D) The torque $\\vec{\\tau}$ with respect to the origin is given by $\\vec{\\tau}=-(20 / 3) \\hat{k} \\mathrm{~N} \\mathrm{~m}$",
+    "gold": "ABD"
+  },
+  {
+    "description": "JEE Adv 2022 Paper 2",
+    "index": 45,
+    "subject": "chem",
+    "type": "MCQ(multiple)",
+    "question": "To check the principle of multiple proportions, a series of pure binary compounds $\\left(\\mathrm{P}_{\\mathrm{m}} \\mathrm{Q}_{\\mathrm{n}}\\right)$ were analyzed and their composition is tabulated below. The correct option(s) is(are)\n\n\\begin{center}\n\n\\begin{tabular}{|l|l|l|}\n\n\\hline\n\nCompound & Weight \\% of P & Weight \\% of Q \\\\\n\n\\hline\n\n$\\mathbf{1}$ & 50 & 50 \\\\\n\n\\hline\n\n$\\mathbf{2}$ & 44.4 & 55.6 \\\\\n\n\\hline\n\n$\\mathbf{3}$ & 40 & 60 \\\\\n\n\\hline\n\n\\end{tabular}\n\n\\end{center}\n\n(A) If empirical formula of compound 3 is $\\mathrm{P}_{3} \\mathrm{Q}_{4}$, then the empirical formula of compound 2 is $\\mathrm{P}_{3} \\mathrm{Q}_{5}$.\n\n(B) If empirical formula of compound 3 is $\\mathrm{P}_{3} \\mathrm{Q}_{2}$ and atomic weight of element $\\mathrm{P}$ is 20 , then the atomic weight of $\\mathrm{Q}$ is 45 .\n\n(C) If empirical formula of compound 2 is $\\mathrm{PQ}$, then the empirical formula of the compound $\\mathbf{1}$ is $\\mathrm{P}_{5} \\mathrm{Q}_{4}$.\n\n(D) If atomic weight of $\\mathrm{P}$ and $\\mathrm{Q}$ are 70 and 35 , respectively, then the empirical formula of compound 1 is $\\mathrm{P}_{2} \\mathrm{Q}$.",
+    "gold": "BC"
+  },
+  {
+    "description": "JEE Adv 2017 Paper 2",
+    "index": 6,
+    "subject": "phy",
+    "type": "MCQ",
+    "question": "A rocket is launched normal to the surface of the Earth, away from the Sun, along the line joining the Sun and the Earth. The Sun is $3 \\times 10^{5}$ times heavier than the Earth and is at a distance $2.5 \\times 10^{4}$ times larger than the radius of the Earth. The escape velocity from Earth's gravitational field is $v_{e}=11.2 \\mathrm{~km} \\mathrm{~s}^{-1}$. The minimum initial velocity $\\left(v_{S}\\right)$ required for the rocket to be able to leave the Sun-Earth system is closest to\n\n(Ignore the rotation and revolution of the Earth and the presence of any other planet)\n\n$[\\mathrm{A}] \\quad v_{S}=22 \\mathrm{~km} \\mathrm{~s}^{-1}$\n\n$[\\mathrm{B}] v_{S}=42 \\mathrm{~km} \\mathrm{~s}^{-1}$\n\n$[\\mathrm{C}] \\quad v_{S}=62 \\mathrm{~km} \\mathrm{~s}^{-1}$\n\n[D] $v_{S}=72 \\mathrm{~km} \\mathrm{~s}^{-1}$",
+    "gold": "B"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 1",
+    "index": 2,
+    "subject": "phy",
+    "type": "MCQ",
+    "question": "A uniform wooden stick of mass $1.6 \\mathrm{~kg}$ and length $l$ rests in an inclined manner on a smooth, vertical wall of height $h(<l)$ such that a small portion of the stick extends beyond the wall. The reaction force of the wall on the stick is perpendicular to the stick. The stick makes an angle of $30^{\\circ}$ with the wall and the bottom of the stick is on a rough floor. The reaction of the wall on the stick is equal in magnitude to the reaction of the floor on the stick. The ratio $h / l$ and the frictional force $f$ at the bottom of the stick are\n\n$\\left(g=10 \\mathrm{~ms} \\mathrm{~s}^{2}\\right)$\n\n(A) $\\frac{h}{l}=\\frac{\\sqrt{3}}{16}, f=\\frac{16 \\sqrt{3}}{3} \\mathrm{~N}$\n\n(B) $\\frac{h}{l}=\\frac{3}{16}, f=\\frac{16 \\sqrt{3}}{3} \\mathrm{~N}$\n\n(C) $\\frac{h}{l}=\\frac{3 \\sqrt{3}}{16}, f=\\frac{8 \\sqrt{3}}{3} \\mathrm{~N}$\n\n(D) $\\frac{h}{l}=\\frac{3 \\sqrt{3}}{16}, f=\\frac{16 \\sqrt{3}}{3} \\mathrm{~N}$",
+    "gold": "D"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 2",
+    "index": 38,
+    "subject": "math",
+    "type": "MCQ",
+    "question": "Let $b_{i}>1$ for $i=1,2, \\ldots, 101$. Suppose $\\log _{e} b_{1}, \\log _{e} b_{2}, \\ldots, \\log _{e} b_{101}$ are in Arithmetic Progression (A.P.) with the common difference $\\log _{e} 2$. Suppose $a_{1}, a_{2}, \\ldots, a_{101}$ are in A.P. such that $a_{1}=b_{1}$ and $a_{51}=b_{51}$. If $t=b_{1}+b_{2}+\\cdots+b_{51}$ and $s=a_{1}+a_{2}+\\cdots+a_{51}$, then\n\n(A) $s>t$ and $a_{101}>b_{101}$\n\n(B) $s>t$ and $a_{101}<b_{101}$\n\n(C) $s<t$ and $a_{101}>b_{101}$\n\n(D) $s<t$ and $a_{101}<b_{101}$",
+    "gold": "B"
+  },
+  {
+    "description": "JEE Adv 2018 Paper 2",
+    "index": 11,
+    "subject": "phy",
+    "type": "Numeric",
+    "question": "A steel wire of diameter $0.5 \\mathrm{~mm}$ and Young's modulus $2 \\times 10^{11} \\mathrm{~N} \\mathrm{~m}^{-2}$ carries a load of mass $M$. The length of the wire with the load is $1.0 \\mathrm{~m}$. A vernier scale with 10 divisions is attached to the end of this wire. Next to the steel wire is a reference wire to which a main scale, of least count $1.0 \\mathrm{~mm}$, is attached. The 10 divisions of the vernier scale correspond to 9 divisions of the main scale. Initially, the zero of vernier scale coincides with the zero of main scale. If the load on the steel wire is increased by $1.2 \\mathrm{~kg}$, what is the vernier scale division which coincides with a main scale division? Take $g=10 \\mathrm{~ms}^{-2}$ and $\\pi=3.2$",
+    "gold": "3"
+  },
+  {
+    "description": "JEE Adv 2021 Paper 2",
+    "index": 30,
+    "subject": "chem",
+    "type": "Numeric",
+    "question": "A sample $(5.6 \\mathrm{~g})$ containing iron is completely dissolved in cold dilute $\\mathrm{HCl}$ to prepare a $250 \\mathrm{~mL}$ of solution. Titration of $25.0 \\mathrm{~mL}$ of this solution requires $12.5 \\mathrm{~mL}$ of $0.03 \\mathrm{M} \\mathrm{KMnO}_4$ solution to reach the end point. Number of moles of $\\mathrm{Fe}^{2+}$ present in $250 \\mathrm{~mL}$ solution is $\\mathbf{x} \\times 10^{-2}$ (consider complete dissolution of $\\mathrm{FeCl}_2$ ). The amount of iron present in the sample is $\\mathbf{y} \\%$ by weight.\n(Assume: $\\mathrm{KMnO}_4$ reacts only with $\\mathrm{Fe}^{2+}$ in the solution\nUse: Molar mass of iron as $56 \\mathrm{~g} \\mathrm{~mol}^{-1}$ ). What is the value of $\\mathbf{y}$?",
+    "gold": "18.75"
+  },
+  {
+    "description": "JEE Adv 2023 Paper 1",
+    "index": 48,
+    "subject": "chem",
+    "type": "MCQ",
+    "question": "Match the reactions (in the given stoichiometry of the reactants) in List-I with one of their products given in List-II and choose the correct option.\n\n\n\n\\textbf{List-I}\n\n\n\n(P) $\\mathrm{P}_{2} \\mathrm{O}_{3}+3 \\mathrm{H}_{2} \\mathrm{O} \\rightarrow$\n\n\n\n(Q) $\\mathrm{P}_{4}+3 \\mathrm{NaOH}+3 \\mathrm{H}_{2} \\mathrm{O} \\rightarrow$\n\n\n\n(R) $\\mathrm{PCl}_{5}+\\mathrm{CH}_{3} \\mathrm{COOH} \\rightarrow$\n\n\n\n(S) $\\mathrm{H}_{3} \\mathrm{PO}_{2}+2 \\mathrm{H}_{2} \\mathrm{O}+4 \\mathrm{AgNO}_{3} \\rightarrow$\n\n\n\n\\textbf{List-II}\n\n\n\n(1) $\\mathrm{P}(\\mathrm{O})\\left(\\mathrm{OCH}_{3}\\right) \\mathrm{Cl}_{2}$\n\n\n\n(2) $\\mathrm{H}_{3} \\mathrm{PO}_{3}$\n\n\n\n(3) $\\mathrm{PH}_{3}$\n\n\n\n(4) $\\mathrm{POCl}_{3}$\n\n\n\n(5) $\\mathrm{H}_{3} \\mathrm{PO}_{4}$\n\n\n\n(A) $\\mathrm{P} \\rightarrow 2$; $\\mathrm{Q} \\rightarrow 3$; $\\mathrm{R} \\rightarrow 1$; $\\mathrm{S} \\rightarrow 5$\n\n\n\n(B) $\\mathrm{P} \\rightarrow 3$; Q $\\rightarrow 5$; R $\\rightarrow 4$; $\\mathrm{S} \\rightarrow 2$\n\n\n\n(C) $\\mathrm{P} \\rightarrow 5 ; \\mathrm{Q} \\rightarrow 2 ; \\mathrm{R} \\rightarrow 1$; S $\\rightarrow 3$\n\n\n\n(D) P $\\rightarrow 2$; Q $\\rightarrow 3$; R $\\rightarrow 4$; $\\mathrm{S} \\rightarrow 5$",
+    "gold": "D"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 1",
+    "index": 33,
+    "subject": "chem",
+    "type": "Integer",
+    "question": "The diffusion coefficient of an ideal gas is proportional to its mean free path and mean speed. The absolute temperature of an ideal gas is increased 4 times and its pressure is increased 2 times. As a result, the diffusion coefficient of this gas increases $x$ times. What is the value of $x$?",
+    "gold": "4"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 1",
+    "index": 51,
+    "subject": "math",
+    "type": "Integer",
+    "question": "Let $m$ be the smallest positive integer such that the coefficient of $x^{2}$ in the expansion of $(1+x)^{2}+(1+x)^{3}+\\cdots+(1+x)^{49}+(1+m x)^{50}$ is $(3 n+1){ }^{51} C_{3}$ for some positive integer $n$. Then what is the value of $n$?",
+    "gold": "5"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 1",
+    "index": 22,
+    "subject": "chem",
+    "type": "MCQ",
+    "question": "Among $[\\mathrm{Ni(CO)}_{4}]$, $[\\mathrm{NiCl}_{4}]^{2-}$, $[\\mathrm{Co(NH_3)_{4}Cl_2}]\\mathrm{Cl}$, $\\mathrm{Na_3}[\\mathrm{CoF_6}]$, $\\mathrm{Na_2O_2}$ and $\\mathrm{CsO_2}$ number of paramagnetic compounds is\n\n(A) 2\n\n(B) 3\n\n(C) 4\n\n(D) 5",
+    "gold": "B"
+  },
+  {
+    "description": "JEE Adv 2021 Paper 2",
+    "index": 38,
+    "subject": "math",
+    "type": "MCQ(multiple)",
+    "question": "Consider a triangle $P Q R$ having sides of lengths $p, q$ and $r$ opposite to the angles $P, Q$ and $R$, respectively. Then which of the following statements is (are) TRUE ?\n\n(A) $\\cos P \\geq 1-\\frac{p^{2}}{2 q r}$\n\n(B) $\\cos R \\geq\\left(\\frac{q-r}{p+q}\\right) \\cos P+\\left(\\frac{p-r}{p+q}\\right) \\cos Q$\n\n(C) $\\frac{q+r}{p}<2 \\frac{\\sqrt{\\sin Q \\sin R}}{\\sin P}$\n\n(D) If $p<q$ and $p<r$, then $\\cos Q>\\frac{p}{r}$ and $\\cos R>\\frac{p}{q}$",
+    "gold": "AB"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 1",
+    "index": 46,
+    "subject": "math",
+    "type": "MCQ(multiple)",
+    "question": "A solution curve of the differential equation $\\left(x^{2}+x y+4 x+2 y+4\\right) \\frac{d y}{d x}-y^{2}=0, x>0$, passes through the point $(1,3)$. Then the solution curve\n\n(A) intersects $y=x+2$ exactly at one point\n\n(B) intersects $y=x+2$ exactly at two points\n\n(C) intersects $y=(x+2)^{2}$\n\n(D) does NO'T intersect $y=(x+3)^{2}$",
+    "gold": "AD"
+  },
+  {
+    "description": "JEE Adv 2017 Paper 2",
+    "index": 42,
+    "subject": "math",
+    "type": "MCQ",
+    "question": "Let $S=\\{1,2,3, \\ldots, 9\\}$. For $k=1,2, \\ldots, 5$, let $N_{k}$ be the number of subsets of $S$, each containing five elements out of which exactly $k$ are odd. Then $N_{1}+N_{2}+N_{3}+N_{4}+N_{5}=$\n\n[A] 210\n\n[B] 252\n\n[C] 125\n\n[D] 126",
+    "gold": "D"
+  },
+  {
+    "description": "JEE Adv 2018 Paper 1",
+    "index": 19,
+    "subject": "chem",
+    "type": "MCQ(multiple)",
+    "question": "The compound(s) which generate(s) $\\mathrm{N}_{2}$ gas upon thermal decomposition below $300^{\\circ} \\mathrm{C}$ is (are)\n\n(A) $\\mathrm{NH}_{4} \\mathrm{NO}_{3}$\n\n(B) $\\left(\\mathrm{NH}_{4}\\right)_{2} \\mathrm{Cr}_{2} \\mathrm{O}_{7}$\n\n(C) $\\mathrm{Ba}\\left(\\mathrm{N}_{3}\\right)_{2}$\n\n(D) $\\mathrm{Mg}_{3} \\mathrm{~N}_{2}$",
+    "gold": "BC"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 2",
+    "index": 47,
+    "subject": "math",
+    "type": "MCQ(multiple)",
+    "question": "Let $a, b \\in \\mathbb{R}$ and $a^{2}+b^{2} \\neq 0$. Suppose $S=\\left\\{z \\in \\mathbb{C}: z=\\frac{1}{a+i b t}, t \\in \\mathbb{R}, t \\neq 0\\right\\}$, where $i=\\sqrt{-1}$. If $z=x+i y$ and $z \\in S$, then $(x, y)$ lies on\n\n(A) the circle with radius $\\frac{1}{2 a}$ and centre $\\left(\\frac{1}{2 a}, 0\\right)$ for $a>0, b \\neq 0$\n\n(B) the circle with radius $-\\frac{1}{2 a}$ and centre $\\left(-\\frac{1}{2 a}, 0\\right)$ for $a<0, b \\neq 0$\n\n(C) the $x$-axis for $a \\neq 0, b=0$\n\n(D) the $y$-axis for $a=0, b \\neq 0$",
+    "gold": "ACD"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 1",
+    "index": 16,
+    "subject": "phy",
+    "type": "Integer",
+    "question": "A hydrogen atom in its ground state is irradiated by light of wavelength 970 A. Taking $h c / e=1.237 \\times 10^{-6} \\mathrm{eV} \\mathrm{m}$ and the ground state energy of hydrogen atom as $-13.6 \\mathrm{eV}$, what is the number of lines present in the emission spectrum?",
+    "gold": "6"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 1",
+    "index": 17,
+    "subject": "phy",
+    "type": "Integer",
+    "question": "Consider two solid spheres $\\mathrm{P}$ and $\\mathrm{Q}$ each of density $8 \\mathrm{gm} \\mathrm{cm}^{-3}$ and diameters $1 \\mathrm{~cm}$ and $0.5 \\mathrm{~cm}$, respectively. Sphere $P$ is dropped into a liquid of density $0.8 \\mathrm{gm} \\mathrm{cm}^{-3}$ and viscosity $\\eta=3$ poiseulles. Sphere $Q$ is dropped into a liquid of density $1.6 \\mathrm{gm} \\mathrm{cm}^{-3}$ and viscosity $\\eta=2$ poiseulles. What is the ratio of the terminal velocities of $P$ and $Q$?",
+    "gold": "3"
+  },
+  {
+    "description": "JEE Adv 2018 Paper 1",
+    "index": 38,
+    "subject": "math",
+    "type": "MCQ(multiple)",
+    "question": "In a triangle $P Q R$, let $\\angle P Q R=30^{\\circ}$ and the sides $P Q$ and $Q R$ have lengths $10 \\sqrt{3}$ and 10 , respectively. Then, which of the following statement(s) is (are) TRUE?\n\n(A) $\\angle Q P R=45^{\\circ}$\n\n(B) The area of the triangle $P Q R$ is $25 \\sqrt{3}$ and $\\angle Q R P=120^{\\circ}$\n\n(C) The radius of the incircle of the triangle $P Q R$ is $10 \\sqrt{3}-15$\n\n(D) The area of the circumcircle of the triangle $P Q R$ is $100 \\pi$",
+    "gold": "BCD"
+  },
+  {
+    "description": "JEE Adv 2023 Paper 1",
+    "index": 8,
+    "subject": "math",
+    "type": "Integer",
+    "question": "Let $\\tan ^{-1}(x) \\in\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$, for $x \\in \\mathbb{R}$. Then what is the number of real solutions of the equation\n\n\n\n$\\sqrt{1+\\cos (2 x)}=\\sqrt{2} \\tan ^{-1}(\\tan x)$ in the set $\\left(-\\frac{3 \\pi}{2},-\\frac{\\pi}{2}\\right) \\cup\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right) \\cup\\left(\\frac{\\pi}{2}, \\frac{3 \\pi}{2}\\right)$?",
+    "gold": "3"
+  },
+  {
+    "description": "JEE Adv 2019 Paper 1",
+    "index": 2,
+    "subject": "phy",
+    "type": "MCQ",
+    "question": "A thin spherical insulating shell of radius $R$ carries a uniformly distributed charge such that the potential at its surface is $V_{0}$. A hole with a small area $\\alpha 4 \\pi R^{2}(\\alpha \\ll 1)$ is made on the shell without affecting the rest of the shell. Which one of the following statements is correct?\n\n(A) The potential at the center of the shell is reduced by $2 \\alpha V_{0}$\n\n(B) The magnitude of electric field at the center of the shell is reduced by $\\frac{\\alpha V_{0}}{2 R}$\n\n(C) The ratio of the potential at the center of the shell to that of the point at $\\frac{1}{2} R$ from center towards the hole will be $\\frac{1-\\alpha}{1-2 \\alpha}$\n\n(D) The magnitude of electric field at a point, located on a line passing through the hole and shell's center, on a distance $2 R$ from the center of the spherical shell will be reduced by $\\frac{\\alpha V_{0}}{2 R}$",
+    "gold": "C"
+  },
+  {
+    "description": "JEE Adv 2021 Paper 2",
+    "index": 2,
+    "subject": "phy",
+    "type": "MCQ(multiple)",
+    "question": "A source, approaching with speed $u$ towards the open end of a stationary pipe of length $L$, is emitting a sound of frequency $f_{s}$. The farther end of the pipe is closed. The speed of sound in air is $v$ and $f_{0}$ is the fundamental frequency of the pipe. For which of the following combination(s) of $u$ and $f_{s}$, will the sound reaching the pipe lead to a resonance?\n\n(A) $u=0.8 v$ and $f_{s}=f_{0}$\n\n(B) $u=0.8 v$ and $f_{s}=2 f_{0}$\n\n(C) $u=0.8 v$ and $f_{s}=0.5 f_{0}$\n\n(D) $u=0.5 v$ and $f_{s}=1.5 f_{0}$",
+    "gold": "AD"
+  },
+  {
+    "description": "JEE Adv 2021 Paper 2",
+    "index": 29,
+    "subject": "chem",
+    "type": "Numeric",
+    "question": "A sample $(5.6 \\mathrm{~g})$ containing iron is completely dissolved in cold dilute $\\mathrm{HCl}$ to prepare a $250 \\mathrm{~mL}$ of solution. Titration of $25.0 \\mathrm{~mL}$ of this solution requires $12.5 \\mathrm{~mL}$ of $0.03 \\mathrm{M} \\mathrm{KMnO}_4$ solution to reach the end point. Number of moles of $\\mathrm{Fe}^{2+}$ present in $250 \\mathrm{~mL}$ solution is $\\mathbf{x} \\times 10^{-2}$ (consider complete dissolution of $\\mathrm{FeCl}_2$ ). The amount of iron present in the sample is $\\mathbf{y} \\%$ by weight.\n(Assume: $\\mathrm{KMnO}_4$ reacts only with $\\mathrm{Fe}^{2+}$ in the solution\nUse: Molar mass of iron as $56 \\mathrm{~g} \\mathrm{~mol}^{-1}$ ). What is the value of $\\mathbf{x}$?",
+    "gold": "1.87"
+  },
+  {
+    "description": "JEE Adv 2019 Paper 2",
+    "index": 27,
+    "subject": "chem",
+    "type": "Numeric",
+    "question": "What is the amount of water produced (in g) in the oxidation of 1 mole of rhombic sulphur by conc. $\\mathrm{HNO}_{3}$ to a compound with the highest oxidation state of sulphur?\n\n(Given data: Molar mass of water $=18 \\mathrm{~g} \\mathrm{~mol}^{-1}$ )",
+    "gold": "288"
+  },
+  {
+    "description": "JEE Adv 2016 Paper 2",
+    "index": 9,
+    "subject": "phy",
+    "type": "MCQ(multiple)",
+    "question": "In an experiment to determine the acceleration due to gravity $g$, the formula used for the time period of a periodic motion is $T=2 \\pi \\sqrt{\\frac{7(R-r)}{5 g}}$. The values of $R$ and $r$ are measured to be $(60 \\pm 1) \\mathrm{mm}$ and $(10 \\pm 1) \\mathrm{mm}$, respectively. In five successive measurements, the time period is found to be $0.52 \\mathrm{~s}, 0.56 \\mathrm{~s}, 0.57 \\mathrm{~s}, 0.54 \\mathrm{~s}$ and $0.59 \\mathrm{~s}$. The least count of the watch used for the measurement of time period is $0.01 \\mathrm{~s}$. Which of the following statement(s) is(are) true?\n\n(A) The error in the measurement of $r$ is $10 \\%$\n\n(B) The error in the measurement of $T$ is $3.57 \\%$\n\n(C) The error in the measurement of $T$ is $2 \\%$\n\n(D) The error in the determined value of $g$ is $11 \\%$",
+    "gold": "ABD"
+  },
+  {
+    "description": "JEE Adv 2018 Paper 2",
+    "index": 9,
+    "subject": "phy",
+    "type": "Numeric",
+    "question": "A particle, of mass $10^{-3} \\mathrm{~kg}$ and charge $1.0 \\mathrm{C}$, is initially at rest. At time $t=0$, the particle comes under the influence of an electric field $\\vec{E}(t)=E_{0} \\sin \\omega t \\hat{i}$, where $E_{0}=1.0 \\mathrm{~N}^{-1}$ and $\\omega=10^{3} \\mathrm{rad} \\mathrm{s}^{-1}$. Consider the effect of only the electrical force on the particle. Then what is the maximum speed, in $m s^{-1}$, attained by the particle at subsequent times?",
+    "gold": "2"
+  },
+  {
+    "description": "JEE Adv 2021 Paper 1",
+    "index": 33,
+    "subject": "chem",
+    "type": "MCQ(multiple)",
+    "question": "The correct statement(s) related to the metal extraction processes is(are)\n\n(A) A mixture of $\\mathrm{PbS}$ and $\\mathrm{PbO}$ undergoes self-reduction to produce $\\mathrm{Pb}$ and $\\mathrm{SO}_{2}$.\n\n(B) In the extraction process of copper from copper pyrites, silica is added to produce copper silicate.\n\n(C) Partial oxidation of sulphide ore of copper by roasting, followed by self-reduction produces blister copper.\n\n(D) In cyanide process, zinc powder is utilized to precipitate gold from $\\mathrm{Na}\\left[\\mathrm{Au}(\\mathrm{CN})_{2}\\right]$.",
+    "gold": "ACD"
+  }
+]

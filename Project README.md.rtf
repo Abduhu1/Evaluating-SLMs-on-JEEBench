@@ -1,0 +1,416 @@
+{\rtf1\ansi\ansicpg1252\cocoartf1561\cocoasubrtf610
+{\fonttbl\f0\fswiss\fcharset0 Helvetica;\f1\fnil\fcharset0 AppleColorEmoji;\f2\fnil\fcharset134 PingFangSC-Regular;
+}
+{\colortbl;\red255\green255\blue255;\red21\green21\blue22;\red69\green73\blue76;\red228\green234\blue244;
+\red13\green62\blue197;}
+{\*\expandedcolortbl;;\cssrgb\c10588\c10980\c11373;\cssrgb\c34118\c35686\c37255;\cssrgb\c91373\c93333\c96471;
+\cssrgb\c4314\c34118\c81569;}
+{\*\listtable{\list\listtemplateid1\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid1\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid1}
+{\list\listtemplateid2\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid101\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid2}
+{\list\listtemplateid3\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid201\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid3}
+{\list\listtemplateid4\listhybrid{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{decimal\}.}{\leveltext\leveltemplateid301\'02\'00.;}{\levelnumbers\'01;}\fi-360\li720\lin720 }{\listname ;}\listid4}
+{\list\listtemplateid5\listhybrid{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{decimal\}.}{\leveltext\leveltemplateid401\'02\'00.;}{\levelnumbers\'01;}\fi-360\li720\lin720 }{\listname ;}\listid5}
+{\list\listtemplateid6\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid501\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid6}
+{\list\listtemplateid7\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid601\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid7}}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}{\listoverride\listid2\listoverridecount0\ls2}{\listoverride\listid3\listoverridecount0\ls3}{\listoverride\listid4\listoverridecount0\ls4}{\listoverride\listid5\listoverridecount0\ls5}{\listoverride\listid6\listoverridecount0\ls6}{\listoverride\listid7\listoverridecount0\ls7}}
+\paperw11900\paperh16840\margl1440\margr1440\vieww10800\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\sl540\sa160\partightenfactor0
+
+\f0\b\fs48 \cf2 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Evaluating Small Language Models on the JEEBench Benchmark\
+\pard\pardeftab720\sl260\sa320\partightenfactor0
+
+\fs24 \cf2 A Comprehensive Analysis of STEM Reasoning in State-of-the-Art SLMs
+\b0 \
+This repository contains the code and data for the M.Tech thesis project, 
+\b "Evaluating Small Language Models on an Advanced Benchmark Dataset."
+\b0  The study presents a rigorous evaluation of seven leading Small Language Models (SLMs) on 
+\b JEEBench
+\b0 , a highly challenging benchmark derived from India's prestigious IIT JEE-Advanced examinations, to assess their mathematical and scientific reasoning capabilities.\
+\pard\pardeftab720\sl400\sa160\partightenfactor0
+
+\f1\fs36 \cf2 \uc0\u55357 \u56540 
+\f0\b  Abstract\
+\pard\pardeftab720\sl260\sa320\partightenfactor0
+
+\b0\fs24 \cf2 Despite the growing interest in deploying Small Language Models (SLMs) for educational applications, a systematic evaluation of their mathematical and scientific reasoning capabilities is lacking. This research addresses this gap by evaluating seven SLMs on 
+\b JEEBench
+\b0 , a challenging benchmark of 120 problems from the IIT JEE-Advanced exams, covering Physics, Chemistry, and Mathematics. We test three prompting methods\'97zero-shot, few-shot, and Chain-of-Thought\'97using a production-grade evaluation framework with strict exact-match scoring. The analysis, based on 2,880 evaluations, reveals that mathematical specialization is decisive, parameter efficiency is a key factor, and certain models exhibit an "anti-prompting" phenomenon. A universal failure on numerical computation tasks highlights fundamental architectural gaps, suggesting that while SLMs can offer significant educational support, careful deployment and safety considerations are essential.\
+\pard\pardeftab720\sl400\sa160\partightenfactor0
+
+\f1\fs36 \cf2 \uc0\u55357 \u56960 
+\f0\b  Breakthrough Discoveries\
+\pard\pardeftab720\sl260\sa160\partightenfactor0
+
+\b0\fs24 \cf2 This research uncovered several revolutionary findings that challenge current assumptions about SLM performance and provide critical insights for future development:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\sa160\partightenfactor0
+\ls1\ilvl0
+\b \cf2 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}
+\f1\b0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 \uc0\u55358 \u56800 
+\f0\b  Mathematical Specialization Supremacy:
+\b0  Domain-specific models like 
+\b Qwen2.5-Math-7B
+\b0  achieved 
+\b 40-92% higher accuracy
+\b0  than general-purpose models, proving that specialized training is critical for complex STEM reasoning.\uc0\u8232 \
+\ls1\ilvl0
+\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}
+\f1\b0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 \uc0\u9889 
+\f0\b  Parameter Efficiency Revolution:
+\b0  The 
+\b Qwen2-1.5B-Instruct
+\b0  model (1.5B parameters) ranked #2 overall, outperforming five larger 7-8B models. This demonstrates that high-quality training and architecture can be more important than parameter count.\uc0\u8232 \
+\ls1\ilvl0
+\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}
+\f1\b0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 \uc0\u9888 \u65039 
+\f0\b  The "Anti-Prompting" Phenomenon:
+\b0  A novel discovery where advanced prompting catastrophically degrades performance. 
+\b Meta-Llama-3-8B
+\b0  showed a 
+\b -55% accuracy drop
+\b0  with few-shot prompting, revealing a critical deployment risk.\uc0\u8232 \
+\ls1\ilvl0
+\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}
+\f1\b0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 \uc0\u9939 \u65039 
+\f0\b  Chain-of-Thought (CoT) Effectiveness:
+\b0  CoT was validated as the optimal strategy for 4 out of 7 models, confirming its benefits for enhancing specialized reasoning, especially in math-tuned models.\uc0\u8232 \
+\ls1\ilvl0
+\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}
+\f1\b0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 \uc0\u55357 \u56610 
+\f0\b  Universal Computational Barrier:
+\b0  A systematic 
+\b 93.3% failure rate on numeric problems
+\b0  across all models was identified, revealing fundamental architectural limitations in handling precise calculations.\uc0\u8232 \
+\ls1\ilvl0
+\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}
+\f1\b0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 \uc0\u55357 \u56620 
+\f0  Subject Difficulty 
+\b Hierarchy:
+\b0  A clear difficulty gradient was established: 
+\b Chemistry (avg 18.2%) > Physics (avg 15.7%) > Mathematics (avg 12.1%)
+\b0 .\uc0\u8232 \
+\pard\pardeftab720\sl400\sa160\partightenfactor0
+
+\f1\fs36 \cf2 \uc0\u55357 \u56522 
+\f0\b  Key Visualizations\
+\pard\pardeftab720\sl260\sa160\partightenfactor0
+
+\fs24 \cf2 Comparative Performance Across Prompting Techniques\
+\pard\pardeftab720\sl260\sa320\partightenfactor0
+
+\i\b0 \cf2 This
+\i0  heatmap shows the exact-match accuracy of each model across the three prompting methods. The dominance of Qwen2.5-Math-7B and the severe underperformance of Meta-Llama-3-8B 
+\i in the few-shot setting are clearly visible.
+\i0 \
+\pard\pardeftab720\sl260\sa160\partightenfactor0
+
+\b \cf2 Performance by Subject Under Optimal Conditions\
+\pard\pardeftab720\sl260\sa320\partightenfactor0
+
+\i\b0 \cf2 This
+\i0  visualization 
+\i breaks down the peak performance of each model by subject, highlighting domain-specific strengths and weaknesses.
+\i0 \
+\pard\pardeftab720\sl260\sa160\partightenfactor0
+
+\b \cf2 Overall Model Performance by Prompting Technique\
+\pard\pardeftab720\sl260\sa320\partightenfactor0
+
+\i\b0 \cf2 This bar chart provides a direct comparison of all models, illustrating the impact of different prompting strategies on their accuracy.
+\i0 \
+\pard\pardeftab720\sl400\sa160\partightenfactor0
+
+\f1\fs36 \cf2 \uc0\u55357 \u56538 
+\f0\b  The JEEBench Benchmark\
+\pard\pardeftab720\sl260\sa160\partightenfactor0
+
+\b0\fs24 \cf2 The evaluation is performed on 
+\b JEEBench
+\b0 , a curated dataset of 120 problems from the highly competitive IIT JEE-Advanced examinations (2016-2023). This benchmark is designed to test deep, multi-step reasoning and domain knowledge across three subjects:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\sa160\partightenfactor0
+\ls2\ilvl0
+\b \cf2 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Physics
+\b0  (40 problems)\uc0\u8232 \
+\ls2\ilvl0
+\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Chemistry
+\b0  (40 problems)\uc0\u8232 \
+\ls2\ilvl0
+\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Mathematics
+\b0  (40 problems)\uc0\u8232 \
+\pard\pardeftab720\sl260\sa160\partightenfactor0
+\cf2 The dataset files used in this project are:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\sa160\partightenfactor0
+\ls3\ilvl0\cf3 \cb4 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 data/dataset120best.json\cf2 \cb1 \strokec2 : The main dataset of 120 problems.\uc0\u8232 \
+\ls3\ilvl0\cf3 \cb4 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 data/few_shot_examples.json\cf2 \cb1 \strokec2 : Curated examples for few-shot prompting.\uc0\u8232 \
+\pard\pardeftab720\sl400\sa160\partightenfactor0
+
+\f1\fs36 \cf2 \uc0\u55358 \u56598 
+\f0\b  Models Evaluated\
+\pard\pardeftab720\sl260\sa160\partightenfactor0
+
+\b0\fs24 \cf2 Seven state-of-the-art Small Language Models were evaluated, representing a diverse range of architectures and training methodologies:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\sa160\partightenfactor0
+\ls4\ilvl0
+\b \cf2 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	1.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Qwen2.5-Math-7B-Instruct
+\b0  (7B)\uc0\u8232 \
+\ls4\ilvl0
+\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	2.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Qwen2-1.5B-Instruct
+\b0  (1.5B)\uc0\u8232 \
+\ls4\ilvl0
+\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	3.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Qwen2.5-Math-1.5B
+\b0  (1.5B)\uc0\u8232 \
+\ls4\ilvl0
+\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	4.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Meta-Llama-3-8B-Instruct
+\b0  (8B)\uc0\u8232 \
+\ls4\ilvl0
+\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	5.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 DeepSeek-R1-Distill-Qwen-7B
+\b0  (7B)\uc0\u8232 \
+\ls4\ilvl0
+\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	6.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 DeepSeek-R1-Distill-Qwen-1.5B
+\b0  (1.5B)\uc0\u8232 \
+\ls4\ilvl0
+\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	7.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Mistral-7B-Instruct-v0.3
+\b0  (7B)\uc0\u8232 \
+\pard\pardeftab720\sl400\sa160\partightenfactor0
+
+\f1\fs36 \cf2 \uc0\u55357 \u56513 
+\f0\b  Repository Structure\
+\pard\pardeftab720\sl260\partightenfactor0
+
+\b0\fs24 \cf3 \cb4 \strokec3 .\
+
+\f2 \'a9\'c0
+\f0 \uc0\u9472 \u9472  assets/\
+\uc0\u9474    
+\f2 \'a9\'c0
+\f0 \uc0\u9472 \u9472  heatmap_comparative.png\
+\uc0\u9474    
+\f2 \'a9\'c0
+\f0 \uc0\u9472 \u9472  heatmap_subjects.png\
+\uc0\u9474    \u9492 \u9472 \u9472  figure_4_1_slm_performance.jpg\
+
+\f2 \'a9\'c0
+\f0 \uc0\u9472 \u9472  data/\
+\uc0\u9474    
+\f2 \'a9\'c0
+\f0 \uc0\u9472 \u9472  dataset120best.json\
+\uc0\u9474    \u9492 \u9472 \u9472  few_shot_examples.json\
+
+\f2 \'a9\'c0
+\f0 \uc0\u9472 \u9472  finalpy.py\
+
+\f2 \'a9\'c0
+\f0 \uc0\u9472 \u9472  requirements.txt\
+
+\f2 \'a9\'c0
+\f0 \uc0\u9472 \u9472  README.md\
+\uc0\u9492 \u9472 \u9472  LICENSE\
+\
+\pard\pardeftab720\sl260\partightenfactor0
+\cf3 \cb1 \
+\pard\pardeftab720\sl400\sa160\partightenfactor0
+
+\f1\fs36 \cf2 \strokec2 \uc0\u9881 \u65039 
+\f0\b  Installation\
+\pard\pardeftab720\sl260\sa160\partightenfactor0
+
+\b0\fs24 \cf2 To set up the environment and run the evaluation script, follow these steps:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\sa160\partightenfactor0
+\ls5\ilvl0
+\b \cf2 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	1.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Clone the repository:
+\b0 \uc0\u8232 \cf3 \cb4 \strokec3 git clone [https://github.com/Abduhu1/Evaluating-SLMs-on-JEEBench.git](https://github.com/Abduhu1/Evaluating-SLMs-on-JEEBench.git)\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\partightenfactor0
+\ls5\ilvl0\cf3 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	2.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 cd Evaluating-SLMs-on-JEEBench\
+\ls5\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	3.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\partightenfactor0
+\ls5\ilvl0\cf3 \cb1 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	4.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\partightenfactor0
+\ls5\ilvl0\cf3 \cb4 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	5.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 \uc0\u8232 \cf2 \cb1 \strokec2 \uc0\u8232 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\sa160\partightenfactor0
+\ls5\ilvl0
+\b \cf2 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	6.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Create and activate a Python virtual environment:
+\b0 \uc0\u8232 \cf3 \cb4 \strokec3 python3 -m venv venv\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\partightenfactor0
+\ls5\ilvl0\cf3 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	7.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 source venv/bin/activate\
+\ls5\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	8.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 # On Windows, use `venv\\Scripts\\activate`\
+\ls5\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	9.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\partightenfactor0
+\ls5\ilvl0\cf3 \cb1 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	10.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\partightenfactor0
+\ls5\ilvl0\cf3 \cb4 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	11.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 \uc0\u8232 \cf2 \cb1 \strokec2 \uc0\u8232 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\sa160\partightenfactor0
+\ls5\ilvl0
+\b \cf2 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	12.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Install the required dependencies:
+\b0 \uc0\u8232 \cf3 \cb4 \strokec3 pip install -r requirements.txt\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\partightenfactor0
+\ls5\ilvl0\cf3 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	13.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\partightenfactor0
+\ls5\ilvl0\cf3 \cb1 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	14.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\partightenfactor0
+\ls5\ilvl0\cf3 \cb4 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	15.	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 \uc0\u8232 \cf2 \cb1 \strokec2 \uc0\u8232 
+\i Note: Ensure you have a compatible CUDA version installed for GPU acceleration.
+\i0 \uc0\u8232 \
+\pard\pardeftab720\sl400\sa160\partightenfactor0
+
+\f1\fs36 \cf2 \uc0\u9654 \u65039 
+\f0\b  How to Run the Evaluation\
+\pard\pardeftab720\sl260\sa320\partightenfactor0
+
+\b0\fs24 \cf2 The \cf3 \cb4 \strokec3 finalpy.py\cf2 \cb1 \strokec2  script is the main entry point for running the evaluations. It is highly configurable via command-line arguments.\
+\pard\pardeftab720\sl260\sa160\partightenfactor0
+
+\b \cf2 Key Arguments:
+\b0 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\sa160\partightenfactor0
+\ls6\ilvl0\cf3 \cb4 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 --model_name\cf2 \cb1 \strokec2 : The Hugging Face model identifier (e.g., \cf3 \cb4 \strokec3 Qwen/Qwen2.5-Math-7B-Instruct\cf2 \cb1 \strokec2 ).\uc0\u8232 \
+\ls6\ilvl0\cf3 \cb4 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 --method\cf2 \cb1 \strokec2 : The prompting method to use (\cf3 \cb4 \strokec3 zero_shot\cf2 \cb1 \strokec2 , \cf3 \cb4 \strokec3 few_shot\cf2 \cb1 \strokec2 , \cf3 \cb4 \strokec3 cot\cf2 \cb1 \strokec2 , \cf3 \cb4 \strokec3 both\cf2 \cb1 \strokec2 , \cf3 \cb4 \strokec3 all\cf2 \cb1 \strokec2 ).\uc0\u8232 \
+\ls6\ilvl0\cf3 \cb4 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 --dataset\cf2 \cb1 \strokec2 : Path to the dataset file (default: \cf3 \cb4 \strokec3 data/dataset120best.json\cf2 \cb1 \strokec2 ).\uc0\u8232 \
+\ls6\ilvl0\cf3 \cb4 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 --max_problems\cf2 \cb1 \strokec2 : The number of problems to evaluate from the dataset.\uc0\u8232 \
+\ls6\ilvl0\cf3 \cb4 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 --temperature\cf2 \cb1 \strokec2 , \cf3 \cb4 \strokec3 --temp_cot\cf2 \cb1 \strokec2 , \cf3 \cb4 \strokec3 --temp_few_shot\cf2 \cb1 \strokec2 : Set the temperature for different methods.\uc0\u8232 \
+\pard\pardeftab720\sl260\sa160\partightenfactor0
+
+\b \cf2 Example Commands:
+\b0 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\sa160\partightenfactor0
+\ls7\ilvl0
+\b \cf2 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Run a zero-shot evaluation on the first 10 problems with Qwen2.5-Math-7B:
+\b0 \uc0\u8232 \cf3 \cb4 \strokec3 python finalpy.py --model_name "Qwen/Qwen2.5-Math-7B-Instruct" --method zero_shot --max_problems 10\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\partightenfactor0
+\ls7\ilvl0\cf3 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\partightenfactor0
+\ls7\ilvl0\cf3 \cb1 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\partightenfactor0
+\ls7\ilvl0\cf3 \cb4 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 \uc0\u8232 \cf2 \cb1 \strokec2 \uc0\u8232 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\sa160\partightenfactor0
+\ls7\ilvl0
+\b \cf2 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Run all three prompting methods on the full 120-problem dataset with Llama-3-8B:
+\b0 \uc0\u8232 \cf3 \cb4 \strokec3 python finalpy.py --model_name "meta-llama/Meta-Llama-3-8B-Instruct" --method all --max_problems 120\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\partightenfactor0
+\ls7\ilvl0\cf3 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\partightenfactor0
+\ls7\ilvl0\cf3 \cb1 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\partightenfactor0
+\ls7\ilvl0\cf3 \cb4 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 \uc0\u8232 \cf2 \cb1 \strokec2 \uc0\u8232 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\sa160\partightenfactor0
+\ls7\ilvl0
+\b \cf2 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Run
+\b0  a few-shot evaluation using 
+\b custom examples:
+\b0 \uc0\u8232 \cf3 \cb4 \strokec3 python finalpy.py --model_name "mistralai/Mistral-7B-Instruct-v0.3" --method few_shot --few_shot_examples "path/to/my_examples.json"\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\partightenfactor0
+\ls7\ilvl0\cf3 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\partightenfactor0
+\ls7\ilvl0\cf3 \cb1 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sl260\partightenfactor0
+\ls7\ilvl0\cf3 \cb4 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 \uc0\u8232 \cf2 \cb1 \strokec2 \uc0\u8232 \
+\pard\pardeftab720\sl400\sa160\partightenfactor0
+
+\f1\fs36 \cf2 \uc0\u55356 \u57286 
+\f0\b  Master Results\
+\pard\pardeftab720\sl260\sa320\partightenfactor0
+
+\b0\fs24 \cf2 The final ranking of all seven models based on their peak exact-match accuracy on JEEBench is as follows:\
+\pard\pardeftab720\sl260\sa240\partightenfactor0
+\cf2 | Rank | Model | Parameters | Best Method | Peak Accuracy | Consistency Score |\
+| 1 | Qwen2.5-Math-7B-Instruct | 7B | CoT | 22.5% | 9.2 / 10 |\
+| 2 | Qwen2-1.5B-Instruct | 1.5B | CoT | 16.1% | 8.8 / 10 |\
+| 3 | Qwen2.5-Math-1.5B | 1.5B | CoT | 15.6% | 8.5 / 10 |\
+| 4 | Meta-Llama-3-8B-Instruct | 8B | Zero-Shot | 15.0% | 6.2 / 10 |\
+| 5 | DeepSeek-R1-Distill-Qwen-7B | 7B | Zero-Shot | 14.2% | 9.5 / 10 |\
+| 6 | DeepSeek-R1-Distill-Qwen-1.5B | 1.5B | Zero/Few-Shot | 14.2% | 9.8 / 10 |\
+| 7 | Mistral-7B-Instruct-v0.3 | 7B | CoT | 11.7% | 7.5 / 10 |\
+\pard\pardeftab720\sl400\sa160\partightenfactor0
+
+\f1\fs36 \cf2 \uc0\u9997 \u65039 
+\f0\b  Citation\
+\pard\pardeftab720\sl260\sa320\partightenfactor0
+
+\b0\fs24 \cf2 If you find this work useful in your research, please consider citing the thesis:\
+\pard\pardeftab720\sl260\partightenfactor0
+\cf3 \cb4 \strokec3 @mastersthesis\{Andrabi2025JeeBench,\
+  author       = \{Abdullah Khurshid Andrabi\},\
+  title        = \{Evaluating Small Language Models on an Advanced Benchmark Dataset\},\
+  school       = \{National Institute of Technology, Srinagar\},\
+  year         = \{2025\},\
+  month        = \{July\},\
+  address      = \{Srinagar, Jammu & Kashmir, India\},\
+  note         = \{M.Tech Thesis\},\
+  supervisor   = \{Dr. Shaima Qureshi\}\
+\}\
+\
+\pard\pardeftab720\sl260\partightenfactor0
+\cf3 \cb1 \
+\pard\pardeftab720\sl400\sa160\partightenfactor0
+
+\f1\fs36 \cf2 \strokec2 \uc0\u55357 \u56911 
+\f0\b  Acknowledgments\
+\pard\pardeftab720\sl260\sa320\partightenfactor0
+
+\b0\fs24 \cf2 I would like to express my deepest gratitude to my guide, 
+\b Dr. Shaima Qureshi
+\b0 , for her invaluable guidance and unwavering support throughout this project. I also thank the 
+\b Department of Computer Science and Engineering
+\b0  at the 
+\b National Institute of Technology, Srinagar
+\b0  for providing the resources and environment for this research.\
+\pard\pardeftab720\sl400\sa160\partightenfactor0
+
+\f1\fs36 \cf2 \uc0\u55357 \u56516 
+\f0\b  License\
+\pard\pardeftab720\sl260\sa320\partightenfactor0
+
+\b0\fs24 \cf2 This project is licensed under the 
+\b MIT License
+\b0 . See the {\field{\*\fldinst{HYPERLINK "https://www.google.com/search?q=LICENSE"}}{\fldrslt \cf5 \ul \ulc5 \strokec5 LICENSE}} file for details.\
+}
