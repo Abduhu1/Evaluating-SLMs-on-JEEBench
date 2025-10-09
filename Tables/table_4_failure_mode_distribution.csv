@@ -1,5 +1,0 @@
-Error Category,Subcategory,Math Specialist (%),Reasoning Optimized (%),General Purpose (%),Overall Failure Dist. (%)
-Calculation Errors,"Arithmetic, Unit Conversion, Precision",25,30,45,35
-Conceptual Misunderstandings,"Formula Misapplication, Concept Confusion",35,35,20,30
-Format & Parsing Issues,"Answer Extraction, Non-compliance",20,15,25,20
-Reasoning Chain Breaks,"Logical Gaps, Self-Contradiction",20,20,10,15

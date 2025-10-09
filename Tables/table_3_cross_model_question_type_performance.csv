@@ -1,5 +1,0 @@
-Question Type,Avg. Zero-Shot Acc. (%),Avg. Few-Shot Acc. (%),Avg. CoT Acc. (%),Overall Avg. Acc. (%),Top Performer (Accuracy)
-MCQ Single,25.0,23.1,24.3,24.1,Meta-Llama-3 (60%)
-MCQ Multiple,8.1,7.9,8.3,8.1,Qwen2.5-Math-1.5B (25%)
-Integer,10.5,8.8,17.9,12.4,Qwen2.5-Math-7B (50%)
-Numeric,8.8,9.3,11.9,10.0,Qwen2.5-Math-1.5B (50%)

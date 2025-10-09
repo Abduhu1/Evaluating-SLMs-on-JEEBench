@@ -1,40 +1,132 @@
-Evaluating Small Language Models on the JEEBench BenchmarkA Comprehensive Analysis of STEM Reasoning in State-of-the-Art SLMsThis repository contains the code and data for the M.Tech thesis project, "Evaluating Small Language Models on an Advanced Benchmark Dataset." The study presents a rigorous evaluation of seven leading Small Language Models (SLMs) on JEEBench, a highly challenging benchmark derived from India's prestigious IIT JEE-Advanced examinations, to assess their mathematical and scientific reasoning capabilities.📜 AbstractDespite the growing interest in deploying Small Language Models (SLMs) for educational applications, a systematic evaluation of their mathematical and scientific reasoning capabilities is lacking. This research addresses this gap by evaluating seven SLMs on JEEBench, a challenging benchmark of 120 problems from the IIT JEE-Advanced exams, covering Physics, Chemistry, and Mathematics. We test three prompting methods—zero-shot, few-shot, and Chain-of-Thought—using a production-grade evaluation framework with strict exact-match scoring. The analysis, based on 2,880 evaluations, reveals that mathematical specialization is decisive, parameter efficiency is a key factor, and certain models exhibit an "anti-prompting" phenomenon. A universal failure on numerical computation tasks highlights fundamental architectural gaps, suggesting that while SLMs can offer significant educational support, careful deployment and safety considerations are essential.🚀 Breakthrough DiscoveriesThis research uncovered several revolutionary findings that challenge current assumptions about SLM performance and provide critical insights for future development:🧠 Mathematical Specialization Supremacy: Domain-specific models like Qwen2.5-Math-7B achieved 40-92% higher accuracy than general-purpose models, proving that specialized training is critical for complex STEM reasoning.⚡ Parameter Efficiency Revolution: The Qwen2-1.5B-Instruct model (1.5B parameters) ranked #2 overall, outperforming five larger 7-8B models. This demonstrates that high-quality training and architecture can be more important than parameter count.⚠️ The "Anti-Prompting" Phenomenon: A novel discovery where advanced prompting catastrophically degrades performance. Meta-Llama-3-8B showed a -55% accuracy drop with few-shot prompting, revealing a critical deployment risk.⛓️ Chain-of-Thought (CoT) Effectiveness: CoT was validated as the optimal strategy for 4 out of 7 models, confirming its benefits for enhancing specialized reasoning, especially in math-tuned models.🔢 Universal Computational Barrier: A systematic 93.3% failure rate on numeric problems across all models was identified, revealing fundamental architectural limitations in handling precise calculations.🔬 Subject Difficulty Hierarchy: A clear difficulty gradient was established: Chemistry (avg 18.2%) > Physics (avg 15.7%) > Mathematics (avg 12.1%).📊 Key VisualizationsComparative Performance Across Prompting TechniquesThis heatmap shows the exact-match accuracy of each model across the three prompting methods. The dominance of Qwen2.5-Math-7B and the severe underperformance of Meta-Llama-3-8B in the few-shot setting are clearly visible.Performance by Subject Under Optimal ConditionsThis visualization breaks down the peak performance of each model by subject, highlighting domain-specific strengths and weaknesses.Overall Model Performance by Prompting TechniqueThis bar chart provides a direct comparison of all models, illustrating the impact of different prompting strategies on their accuracy.📚 The JEEBench BenchmarkThe evaluation is performed on JEEBench, a curated dataset of 120 problems from the highly competitive IIT JEE-Advanced examinations (2016-2023). This benchmark is designed to test deep, multi-step reasoning and domain knowledge across three subjects:Physics (40 problems)Chemistry (40 problems)Mathematics (40 problems)The dataset files used in this project are:data/dataset120best.json: The main dataset of 120 problems.data/few_shot_examples.json: Curated examples for few-shot prompting.🤖 Models EvaluatedSeven state-of-the-art Small Language Models were evaluated, representing a diverse range of architectures and training methodologies:Qwen2.5-Math-7B-Instruct (7B)Qwen2-1.5B-Instruct (1.5B)Qwen2.5-Math-1.5B (1.5B)Meta-Llama-3-8B-Instruct (8B)DeepSeek-R1-Distill-Qwen-7B (7B)DeepSeek-R1-Distill-Qwen-1.5B (1.5B)Mistral-7B-Instruct-v0.3 (7B)📁 Repository Structure.
-├── assets/
-│   ├── heatmap_comparative.png
-│   ├── heatmap_subjects.png
-│   └── figure_4_1_slm_performance.jpg
-├── data/
-│   ├── dataset120best.json
-│   └── few_shot_examples.json
-├── finalpy.py
-├── requirements.txt
-├── README.md
-└── LICENSE
+# **Evaluating Small Language Models on JEEBench**
 
-⚙️ InstallationTo set up the environment and run the evaluation script, follow these steps:Clone the repository:git clone [https://github.com/Abduhu1/Evaluating-SLMs-on-JEEBench.git](https://github.com/Abduhu1/Evaluating-SLMs-on-JEEBench.git)
-cd Evaluating-SLMs-on-JEEBench
+This repository contains the official code and resources for the research paper, "Evaluating Small Language Models on the JEEBench Expert Benchmark" (Andrabi, 2025). The project provides a fully automated framework to assess the expert-level reasoning capabilities of Small Language Models (SLMs) on a challenging subset of the JEEBench benchmark.
 
-Create and activate a Python virtual environment:python3 -m venv venv
-source venv/bin/activate
-# On Windows, use `venv\Scripts\activate`
+## **Abstract**
 
-Install the required dependencies:pip install -r requirements.txt
+The deployment of Small Language Models (SLMs) in high-stakes educational applications is hampered by a gap between their purported capabilities and proven performance on expert-level reasoning tasks. This research addresses this challenge by evaluating seven state-of-the-art SLMs on a curated 120-problem subset of JEEBench, a definitive benchmark derived from India's highly competitive IIT JEE-Advanced examinations. Our fully automated framework assesses zero-shot, few-shot, and Chain-of-Thought (COT) prompting across a diverse portfolio of SLMs (1.5B-8B parameters). A production-grade answer extraction pipeline enforces strict format compliance, measuring both correct reasoning and the ability to generate machine-parsable outputs.
 
-Note: Ensure you have a compatible CUDA version installed for GPU acceleration.▶️ How to Run the EvaluationThe finalpy.py script is the main entry point for running the evaluations. It is highly configurable via command-line arguments.Key Arguments:--model_name: The Hugging Face model identifier (e.g., Qwen/Qwen2.5-Math-7B-Instruct).--method: The prompting method to use (zero_shot, few_shot, cot, both, all).--dataset: Path to the dataset file (default: data/dataset120best.json).--max_problems: The number of problems to evaluate from the dataset.--temperature, --temp_cot, --temp_few_shot: Set the temperature for different methods.Example Commands:Run a zero-shot evaluation on the first 10 problems with Qwen2.5-Math-7B:python finalpy.py --model_name "Qwen/Qwen2.5-Math-7B-Instruct" --method zero_shot --max_problems 10
+## **Key Findings**
 
-Run all three prompting methods on the full 120-problem dataset with Llama-3-8B:python finalpy.py --model_name "meta-llama/Meta-Llama-3-8B-Instruct" --method all --max_problems 120
+* **Mathematical Specialization is Decisive:** The specialized Qwen2.5-Math-7B-Instruct model achieved 22.5% accuracy, outperforming general-purpose models by 40-92%.  
+* **Parameter-Efficiency Challenges Scaling Laws:** The 1.5B parameter Qwen2-1.5B-Instruct ranked second overall (16.1% accuracy), surpassing several larger 7-8B models.  
+* **The "Anti-Prompting" Phenomenon:** Meta-Llama-3-8B-Instruct suffered a catastrophic 55% performance collapse with few-shot prompting, exposing a critical deployment vulnerability.  
+* **A Universal Computational Barrier:** A systematic 93.3% failure rate on Numeric-type problems was observed across all models, revealing a fundamental architectural limitation in current transformers for tasks requiring high numerical fidelity.
 
-Run a few-shot evaluation using custom examples:python finalpy.py --model_name "mistralai/Mistral-7B-Instruct-v0.3" --method few_shot --few_shot_examples "path/to/my_examples.json"
+## **Methodology Overview**
 
-🏆 Master ResultsThe final ranking of all seven models based on their peak exact-match accuracy on JEEBench is as follows:| Rank | Model | Parameters | Best Method | Peak Accuracy | Consistency Score || 1 | Qwen2.5-Math-7B-Instruct | 7B | CoT | 22.5% | 9.2 / 10 || 2 | Qwen2-1.5B-Instruct | 1.5B | CoT | 16.1% | 8.8 / 10 || 3 | Qwen2.5-Math-1.5B | 1.5B | CoT | 15.6% | 8.5 / 10 || 4 | Meta-Llama-3-8B-Instruct | 8B | Zero-Shot | 15.0% | 6.2 / 10 || 5 | DeepSeek-R1-Distill-Qwen-7B | 7B | Zero-Shot | 14.2% | 9.5 / 10 || 6 | DeepSeek-R1-Distill-Qwen-1.5B | 1.5B | Zero/Few-Shot | 14.2% | 9.8 / 10 || 7 | Mistral-7B-Instruct-v0.3 | 7B | CoT | 11.7% | 7.5 / 10 |✍️ CitationIf you find this work useful in your research, please consider citing the thesis:@mastersthesis{Andrabi2025JeeBench,
-  author       = {Abdullah Khurshid Andrabi},
-  title        = {Evaluating Small Language Models on an Advanced Benchmark Dataset},
-  school       = {National Institute of Technology, Srinagar},
-  year         = {2025},
-  month        = {July},
-  address      = {Srinagar, Jammu & Kashmir, India},
-  note         = {M.Tech Thesis},
-  supervisor   = {Dr. Shaima Qureshi}
-}
+The evaluation used a curated 120-problem subset of JEEBench, spanning Physics, Chemistry, and Mathematics. Seven state-of-the-art SLMs were evaluated using a fully automated pipeline that tested zero-shot, few-shot, and Chain-of-Thought prompting strategies. The pipeline included a strict answer-extraction module to measure both reasoning accuracy and format compliance, ensuring a rigorous, deployment-oriented assessment.
 
-🙏 AcknowledgmentsI would like to express my deepest gratitude to my guide, Dr. Shaima Qureshi, for her invaluable guidance and unwavering support throughout this project. I also thank the Department of Computer Science and Engineering at the National Institute of Technology, Srinagar for providing the resources and environment for this research.📄 LicenseThis project is licensed under the MIT License. See the LICENSE file for details.
+## **Repository Structure**
+
+.  
+├── data/  
+│   ├── dataset120best.json  
+│   └── few\_shot\_examples.json  
+├── paper/  
+│   └── Evaluating-SLMs-on-JEEBench-Paper.pdf  
+├── src/  
+│   └── evaluate\_models.py  
+├── .gitignore  
+├── LICENSE  
+├── README.md  
+└── requirements.txt
+
+## **Setup and Usage**
+
+Below are detailed instructions for setting up and running the evaluation framework on different platforms.
+
+### **1\. Google Colab Notebooks**
+
+**Prerequisites:** A Google account and access to Google Colab. A Colab Pro subscription is recommended for T4 GPU access.
+
+1. **Open Colab and Set Runtime:**  
+   * Go to [colab.research.google.com](https://colab.research.google.com).  
+   * Click File \> New notebook.  
+   * Click Runtime \> Change runtime type and select T4 GPU as the hardware accelerator.  
+2. **Clone the Repository:**  
+   * In a code cell, clone the GitHub repository:  
+     \!git clone \[https://github.com/your-username/Evaluating-SLMs-on-JEEBench.git\](https://github.com/your-username/Evaluating-SLMs-on-JEEBench.git)  
+     %cd Evaluating-SLMs-on-JEEBench
+
+3. **Install Dependencies:**  
+   * Install the required Python packages from requirements.txt:  
+     \!pip install \-r requirements.txt
+
+4. **Run the Evaluation:**  
+   * Execute the main evaluation script. You can specify the model, method, and number of problems. For example, to run the Mistral 7B model using the all methods on the first 10 problems:  
+     \!python src/evaluate\_models.py \\  
+         \--model\_name "mistralai/Mistral-7B-Instruct-v0.3" \\  
+         \--dataset "data/dataset120best.json" \\  
+         \--method "all" \\  
+         \--max\_problems 10
+
+   * Results and visualizations will be saved in the repository directory.
+
+### **2\. Kaggle Notebooks**
+
+**Prerequisites:** A Kaggle account.
+
+1. **Create a New Kaggle Notebook:**  
+   * Go to [Kaggle](https://www.kaggle.com/) and click Create \> New Notebook.  
+   * In the right-hand settings panel, under Accelerator, select GPU T4 x2.  
+2. **Clone the Repository:**  
+   * In a code cell, clone the repository:  
+     \!git clone \[https://github.com/your-username/Evaluating-SLMs-on-JEEBench.git\](https://github.com/your-username/Evaluating-SLMs-on-JEEBench.git)  
+     import os  
+     os.chdir('Evaluating-SLMs-on-JEEBench')
+
+3. **Install Dependencies:**  
+   * Install the required packages:  
+     \!pip install \-r requirements.txt
+
+4. **Run the Evaluation:**  
+   * Execute the main script. For example, to run the Qwen 1.5B model with the cot method on 15 problems:  
+     \!python src/evaluate\_models.py \\  
+         \--model\_name "Qwen/Qwen2-1.5B-Instruct" \\  
+         \--dataset "data/dataset120best.json" \\  
+         \--method "cot" \\  
+         \--max\_problems 15
+
+### **3\. Locally with VS Code**
+
+**Prerequisites:**
+
+* Python 3.8 or higher.  
+* An NVIDIA GPU with at least 16GB VRAM and CUDA installed.  
+* Git installed on your system.  
+* Visual Studio Code with the Python extension.  
+1. **Clone the Repository:**  
+   * Open a terminal or command prompt and run:  
+     git clone \[https://github.com/your-username/Evaluating-SLMs-on-JEEBench.git\](https://github.com/your-username/Evaluating-SLMs-on-JEEBench.git)  
+     cd Evaluating-SLMs-on-JEEBench
+
+2. **Create a Virtual Environment:**  
+   * It is highly recommended to use a virtual environment:  
+     python3 \-m venv venv  
+     source venv/bin/activate  \# On Windows, use \`venv\\Scripts\\activate\`
+
+3. **Install Dependencies:**  
+   * Install the project's dependencies:  
+     pip install \-r requirements.txt
+
+4. **Run the Evaluation in VS Code:**  
+   * Open the Evaluating-SLMs-on-JEEBench folder in VS Code.  
+   * Open the integrated terminal (Ctrl+ or Cmd+).  
+   * Run the evaluation script. For example, to evaluate Meta-Llama-3-8B with the few\_shot method on 5 problems:  
+     python src/evaluate\_models.py \\  
+         \--model\_name "meta-llama/Meta-Llama-3-8B-Instruct" \\  
+         \--dataset "data/dataset120best.json" \\  
+         \--method "few\_shot" \\  
+         \--max\_problems 5
+
+## **Citation**
+
+If you use this work, please cite the following paper:
+
+@inproceedings{andrabi2025evaluating,  
+  title={Evaluating Small Language Models on the JEEBench Expert Benchmark},  
+  author={Andrabi, Abdullah Khurshid},  
+  year={2025},  
+  publisher={National Institute of Technology, Srinagar}  
+}  
