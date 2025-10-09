@@ -1,0 +1,14 @@
+﻿# Core ML/DL Libraries
+torch
+transformers
+bitsandbytes
+accelerate
+ 
+# Data Handling & Visualization
+matplotlib
+seaborn
+scipy
+ 
+# Optional, but recommended for notebook environments
+jupyter
+notebook
