@@ -20,13 +20,13 @@ The evaluation used a curated 120-problem subset of JEEBench, spanning Physics, 
 ## **Repository Structure**
 
 .  
+├── assets/  
+│   └── (Your images and visual assets go here)  
 ├── data/  
 │   ├── dataset120best.json  
 │   └── few\_shot\_examples.json  
-├── paper/  
-│   └── Evaluating-SLMs-on-JEEBench-Paper.pdf  
 ├── src/  
-│   └── evaluate\_models.py  
+│   └── finalpy.py  
 ├── .gitignore  
 ├── LICENSE  
 ├── README.md  
@@ -54,8 +54,8 @@ Below are detailed instructions for setting up and running the evaluation framew
      \!pip install \-r requirements.txt
 
 4. **Run the Evaluation:**  
-   * Execute the main evaluation script. You can specify the model, method, and number of problems. For example, to run the Mistral 7B model using the all methods on the first 10 problems:  
-     \!python src/evaluate\_models.py \\  
+   * Execute the main evaluation script. For example, to run the Mistral 7B model using the all methods on the first 10 problems:  
+     \!python src/finalpy.py \\  
          \--model\_name "mistralai/Mistral-7B-Instruct-v0.3" \\  
          \--dataset "data/dataset120best.json" \\  
          \--method "all" \\  
@@ -82,7 +82,7 @@ Below are detailed instructions for setting up and running the evaluation framew
 
 4. **Run the Evaluation:**  
    * Execute the main script. For example, to run the Qwen 1.5B model with the cot method on 15 problems:  
-     \!python src/evaluate\_models.py \\  
+     \!python src/finalpy.py \\  
          \--model\_name "Qwen/Qwen2-1.5B-Instruct" \\  
          \--dataset "data/dataset120best.json" \\  
          \--method "cot" \\  
@@ -113,20 +113,10 @@ Below are detailed instructions for setting up and running the evaluation framew
 4. **Run the Evaluation in VS Code:**  
    * Open the Evaluating-SLMs-on-JEEBench folder in VS Code.  
    * Open the integrated terminal (Ctrl+ or Cmd+).  
-   * Run the evaluation script. For example, to evaluate Meta-Llama-3-8B with the few\_shot method on 5 problems:  
-     python src/evaluate\_models.py \\  
+   * Run the evaluation script. To run an evaluation using the few-shot method, you must also provide the path to the few-shot dataset:  
+     python src/finalpy.py \\  
          \--model\_name "meta-llama/Meta-Llama-3-8B-Instruct" \\  
          \--dataset "data/dataset120best.json" \\  
          \--method "few\_shot" \\  
-         \--max\_problems 5
-
-## **Citation**
-
-If you use this work, please cite the following paper:
-
-@inproceedings{andrabi2025evaluating,  
-  title={Evaluating Small Language Models on the JEEBench Expert Benchmark},  
-  author={Andrabi, Abdullah Khurshid},  
-  year={2025},  
-  publisher={National Institute of Technology, Srinagar}  
-}  
+         \--few\_shot\_examples "data/few\_shot\_examples.json" \\  
+         \--max\_problems 5  
