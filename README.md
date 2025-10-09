@@ -1,6 +1,6 @@
 # **Evaluating Small Language Models on JEEBench**
 
-This repository contains the official code and resources for the research paper, "Evaluating Small Language Models on the JEEBench Expert Benchmark" (Andrabi, 2025). The project provides a fully automated framework to assess the expert-level reasoning capabilities of Small Language Models (SLMs) on a challenging subset of the JEEBench benchmark.
+This repository contains the official code and resources for the research project, "Evaluating Small Language Models on the JEEBench Expert Benchmark". The project provides a fully automated framework to assess the expert-level reasoning capabilities of Small Language Models (SLMs) on a challenging subset of the JEEBench benchmark.
 
 ## **Abstract**
 
